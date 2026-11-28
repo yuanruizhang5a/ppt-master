@@ -1,0 +1,414 @@
+{
+  "backup": "/home/zyr/myCode/ppt-master/projects/course-rocq/induction.before-basics-2-style-1.pptx",
+  "output": "/home/zyr/myCode/ppt-master/projects/course-rocq/induction.pptx",
+  "slides": [
+    {
+      "slide": 1,
+      "section": "Induction",
+      "focus": "Chapter outline",
+      "source_lines": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "slide": 2,
+      "section": "Separate Compilation",
+      "focus": "Import the previous chapter",
+      "source_lines": [
+        [
+          4,
+          30
+        ]
+      ]
+    },
+    {
+      "slide": 3,
+      "section": "Separate Compilation",
+      "focus": "Build in dependency order",
+      "source_lines": [
+        [
+          49,
+          92
+        ]
+      ]
+    },
+    {
+      "slide": 4,
+      "section": "Separate Compilation",
+      "focus": "Compile from an IDE and diagnose failures",
+      "source_lines": [
+        [
+          31,
+          48
+        ],
+        [
+          93,
+          139
+        ]
+      ]
+    },
+    {
+      "slide": 5,
+      "section": "Proof by Induction",
+      "focus": "Why simplification gets stuck",
+      "source_lines": [
+        [
+          140,
+          158
+        ]
+      ]
+    },
+    {
+      "slide": 6,
+      "section": "Proof by Induction",
+      "focus": "Why destruct is insufficient",
+      "source_lines": [
+        [
+          159,
+          177
+        ]
+      ]
+    },
+    {
+      "slide": 7,
+      "section": "Proof by Induction",
+      "focus": "The induction principle",
+      "source_lines": [
+        [
+          178,
+          197
+        ]
+      ]
+    },
+    {
+      "slide": 8,
+      "section": "Proof by Induction",
+      "focus": "Prove right identity for addition",
+      "source_lines": [
+        [
+          198,
+          203
+        ]
+      ]
+    },
+    {
+      "slide": 9,
+      "section": "Proof by Induction",
+      "focus": "Read the generated proof state",
+      "source_lines": [
+        [
+          204,
+          222
+        ],
+        [
+          233,
+          237
+        ]
+      ]
+    },
+    {
+      "slide": 10,
+      "section": "Proof by Induction",
+      "focus": "Subtract a number from itself",
+      "source_lines": [
+        [
+          223,
+          232
+        ]
+      ]
+    },
+    {
+      "slide": 11,
+      "section": "Proof by Induction",
+      "focus": "Practice: basic induction",
+      "source_lines": [
+        [
+          238,
+          263
+        ]
+      ]
+    },
+    {
+      "slide": 12,
+      "section": "Proof by Induction",
+      "focus": "Practice: doubling a number",
+      "source_lines": [
+        [
+          264,
+          280
+        ]
+      ]
+    },
+    {
+      "slide": 13,
+      "section": "Proof by Induction",
+      "focus": "Practice: equality and parity",
+      "source_lines": [
+        [
+          281,
+          307
+        ]
+      ]
+    },
+    {
+      "slide": 14,
+      "section": "Proofs Within Proofs",
+      "focus": "Prove a local fact in place",
+      "source_lines": [
+        [
+          308,
+          327
+        ]
+      ]
+    },
+    {
+      "slide": 15,
+      "section": "Proofs Within Proofs",
+      "focus": "Understand the two subgoals",
+      "source_lines": [
+        [
+          328,
+          333
+        ]
+      ]
+    },
+    {
+      "slide": 16,
+      "section": "Proofs Within Proofs",
+      "focus": "A rewrite can hit the wrong sum",
+      "source_lines": [
+        [
+          334,
+          353
+        ]
+      ]
+    },
+    {
+      "slide": 17,
+      "section": "Proofs Within Proofs",
+      "focus": "Target the intended inner sum",
+      "source_lines": [
+        [
+          354,
+          367
+        ]
+      ]
+    },
+    {
+      "slide": 18,
+      "section": "Formal vs. Informal Proof",
+      "focus": "A proof is an act of communication",
+      "source_lines": [
+        [
+          368,
+          418
+        ]
+      ]
+    },
+    {
+      "slide": 19,
+      "section": "Formal vs. Informal Proof",
+      "focus": "A compact script hides proof state",
+      "source_lines": [
+        [
+          419,
+          429
+        ]
+      ]
+    },
+    {
+      "slide": 20,
+      "section": "Formal vs. Informal Proof",
+      "focus": "Make the two cases visible",
+      "source_lines": [
+        [
+          430,
+          447
+        ]
+      ]
+    },
+    {
+      "slide": 21,
+      "section": "Formal vs. Informal Proof",
+      "focus": "Explain the mathematical argument",
+      "source_lines": [
+        [
+          448,
+          484
+        ]
+      ]
+    },
+    {
+      "slide": 22,
+      "section": "Formal vs. Informal Proof",
+      "focus": "Practice explaining proofs to humans",
+      "source_lines": [
+        [
+          485,
+          513
+        ]
+      ]
+    },
+    {
+      "slide": 23,
+      "section": "More Exercises",
+      "focus": "Shuffle addition before multiplication",
+      "source_lines": [
+        [
+          514,
+          535
+        ]
+      ]
+    },
+    {
+      "slide": 24,
+      "section": "More Exercises",
+      "focus": "Predict a method before writing tactics",
+      "source_lines": [
+        [
+          536,
+          545
+        ]
+      ]
+    },
+    {
+      "slide": 25,
+      "section": "More Exercises",
+      "focus": "Practice: comparisons and booleans",
+      "source_lines": [
+        [
+          546,
+          565
+        ]
+      ]
+    },
+    {
+      "slide": 26,
+      "section": "More Exercises",
+      "focus": "Practice: arithmetic and boolean logic",
+      "source_lines": [
+        [
+          566,
+          590
+        ]
+      ]
+    },
+    {
+      "slide": 27,
+      "section": "Nat to Bin and Back to Nat",
+      "focus": "Restore the binary representation",
+      "source_lines": [
+        [
+          591,
+          613
+        ]
+      ]
+    },
+    {
+      "slide": 28,
+      "section": "Nat to Bin and Back to Nat",
+      "focus": "Increment commutes with conversion",
+      "source_lines": [
+        [
+          614,
+          640
+        ]
+      ]
+    },
+    {
+      "slide": 29,
+      "section": "Nat to Bin and Back to Nat",
+      "focus": "Convert natural numbers to binary",
+      "source_lines": [
+        [
+          641,
+          650
+        ],
+        [
+          658,
+          663
+        ]
+      ]
+    },
+    {
+      "slide": 30,
+      "section": "Nat to Bin and Back to Nat",
+      "focus": "Let program structure guide the proof",
+      "source_lines": [
+        [
+          651,
+          657
+        ]
+      ]
+    },
+    {
+      "slide": 31,
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "focus": "The reverse round trip fails",
+      "source_lines": [
+        [
+          664,
+          677
+        ]
+      ]
+    },
+    {
+      "slide": 32,
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "focus": "Prepare doubling lemmas",
+      "source_lines": [
+        [
+          678,
+          691
+        ]
+      ]
+    },
+    {
+      "slide": 33,
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "focus": "Check zero and increment compatibility",
+      "source_lines": [
+        [
+          692,
+          705
+        ]
+      ]
+    },
+    {
+      "slide": 34,
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "focus": "Choose one simplest representation",
+      "source_lines": [
+        [
+          706,
+          739
+        ]
+      ]
+    },
+    {
+      "slide": 35,
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "focus": "Define and check normalization",
+      "source_lines": [
+        [
+          740,
+          748
+        ]
+      ]
+    },
+    {
+      "slide": 36,
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "focus": "Prove the corrected round trip",
+      "source_lines": [
+        [
+          749,
+          764
+        ]
+      ]
+    }
+  ]
+}

@@ -114,3 +114,10 @@ stdout:
   [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/validation/readback.md
 === 2026-11-28T22:24:22.008Z END run=b54e54ee5b4a elapsed_ms=246 output_lines=3 retained=1 omitted=2 ===
 === 2026-11-28T22:24:22.038Z END run=1cdca85c41d4 elapsed_ms=475 output_lines=3 retained=0 omitted=3 ===
+
+=== 2026-11-28T22:37:49.655Z PYTHON run=f1220b530da7 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq/induction.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/validation/induction-basics-2-readback.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/validation/induction-basics-2-readback.md
+=== 2026-11-28T22:37:49.864Z END run=f1220b530da7 elapsed_ms=209 output_lines=3 retained=1 omitted=2 ===
