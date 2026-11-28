@@ -1,0 +1,1332 @@
+{
+  "slide_count": 36,
+  "text_frames": [
+    {
+      "slide": 1,
+      "slot": "s64_sh3",
+      "right_px": 548.7,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh5",
+      "right_px": 333.2,
+      "bottom_px": 155.6
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh6",
+      "right_px": 290.6,
+      "bottom_px": 211.6
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh7",
+      "right_px": 311.9,
+      "bottom_px": 267.6
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh8",
+      "right_px": 372.7,
+      "bottom_px": 323.6
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh9",
+      "right_px": 252.3,
+      "bottom_px": 379.6
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh12",
+      "right_px": 248.5,
+      "bottom_px": 472.0
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh13",
+      "right_px": 513.7,
+      "bottom_px": 552.3
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh15",
+      "right_px": 494.9,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 1,
+      "slot": "s64_sh16",
+      "right_px": 415.7,
+      "bottom_px": 738.0
+    },
+    {
+      "slide": 2,
+      "slot": "s53_sh2",
+      "right_px": 354.7,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 2,
+      "slot": "s53_sh3",
+      "right_px": 480.6,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 2,
+      "slot": "s53_sh6",
+      "right_px": 370.2,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 2,
+      "slot": "s53_sh7",
+      "right_px": 468.5,
+      "bottom_px": 428.5
+    },
+    {
+      "slide": 2,
+      "slot": "s53_sh9",
+      "right_px": 303.8,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 3,
+      "slot": "s53_sh2",
+      "right_px": 354.7,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 3,
+      "slot": "s53_sh3",
+      "right_px": 450.0,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 3,
+      "slot": "s53_sh6",
+      "right_px": 353.4,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 3,
+      "slot": "s53_sh7",
+      "right_px": 653.9,
+      "bottom_px": 516.4
+    },
+    {
+      "slide": 3,
+      "slot": "s53_sh9",
+      "right_px": 363.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh3",
+      "right_px": 421.2,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh5",
+      "right_px": 296.7,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh6",
+      "right_px": 538.3,
+      "bottom_px": 234.6
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh8",
+      "right_px": 310.8,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh9",
+      "right_px": 579.2,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh11",
+      "right_px": 432.2,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh12",
+      "right_px": 591.3,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh15",
+      "right_px": 366.1,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 4,
+      "slot": "s03_sh16",
+      "right_px": 733.3,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 5,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 5,
+      "slot": "s53_sh3",
+      "right_px": 502.4,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 5,
+      "slot": "s53_sh6",
+      "right_px": 383.0,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 5,
+      "slot": "s53_sh7",
+      "right_px": 442.0,
+      "bottom_px": 487.1
+    },
+    {
+      "slide": 5,
+      "slot": "s53_sh9",
+      "right_px": 327.3,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 6,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 6,
+      "slot": "s53_sh3",
+      "right_px": 599.2,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 6,
+      "slot": "s53_sh6",
+      "right_px": 361.8,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 6,
+      "slot": "s53_sh7",
+      "right_px": 587.7,
+      "bottom_px": 516.4
+    },
+    {
+      "slide": 6,
+      "slot": "s53_sh9",
+      "right_px": 380.9,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh3",
+      "right_px": 357.3,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh5",
+      "right_px": 217.8,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh6",
+      "right_px": 244.6,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh8",
+      "right_px": 275.2,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh9",
+      "right_px": 470.4,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh11",
+      "right_px": 344.0,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh12",
+      "right_px": 475.4,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh15",
+      "right_px": 509.7,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 7,
+      "slot": "s03_sh16",
+      "right_px": 708.9,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 8,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 8,
+      "slot": "s53_sh3",
+      "right_px": 533.9,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 8,
+      "slot": "s53_sh6",
+      "right_px": 403.0,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 8,
+      "slot": "s53_sh7",
+      "right_px": 587.7,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 8,
+      "slot": "s53_sh9",
+      "right_px": 318.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh3",
+      "right_px": 357.3,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh5",
+      "right_px": 369.5,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh6",
+      "right_px": 708.0,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh8",
+      "right_px": 247.0,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh9",
+      "right_px": 550.3,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh11",
+      "right_px": 323.9,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh12",
+      "right_px": 571.5,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh15",
+      "right_px": 442.5,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 9,
+      "slot": "s03_sh16",
+      "right_px": 694.5,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 10,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 10,
+      "slot": "s53_sh3",
+      "right_px": 599.4,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 10,
+      "slot": "s53_sh6",
+      "right_px": 385.6,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 10,
+      "slot": "s53_sh7",
+      "right_px": 587.7,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 10,
+      "slot": "s53_sh9",
+      "right_px": 311.6,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 11,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 11,
+      "slot": "s53_sh3",
+      "right_px": 508.1,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 11,
+      "slot": "s53_sh6",
+      "right_px": 333.6,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 11,
+      "slot": "s53_sh7",
+      "right_px": 534.7,
+      "bottom_px": 604.3
+    },
+    {
+      "slide": 11,
+      "slot": "s53_sh9",
+      "right_px": 351.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 12,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 12,
+      "slot": "s53_sh3",
+      "right_px": 574.3,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 12,
+      "slot": "s53_sh6",
+      "right_px": 372.2,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 12,
+      "slot": "s53_sh7",
+      "right_px": 481.7,
+      "bottom_px": 575.0
+    },
+    {
+      "slide": 12,
+      "slot": "s53_sh9",
+      "right_px": 362.7,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 13,
+      "slot": "s53_sh2",
+      "right_px": 305.0,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 13,
+      "slot": "s53_sh3",
+      "right_px": 676.3,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 13,
+      "slot": "s53_sh6",
+      "right_px": 371.8,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 13,
+      "slot": "s53_sh7",
+      "right_px": 521.5,
+      "bottom_px": 516.4
+    },
+    {
+      "slide": 13,
+      "slot": "s53_sh9",
+      "right_px": 347.0,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 14,
+      "slot": "s53_sh2",
+      "right_px": 329.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 14,
+      "slot": "s53_sh3",
+      "right_px": 558.8,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 14,
+      "slot": "s53_sh6",
+      "right_px": 346.1,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 14,
+      "slot": "s53_sh7",
+      "right_px": 601.0,
+      "bottom_px": 575.0
+    },
+    {
+      "slide": 14,
+      "slot": "s53_sh9",
+      "right_px": 395.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh3",
+      "right_px": 389.2,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh5",
+      "right_px": 336.0,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh6",
+      "right_px": 539.8,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh8",
+      "right_px": 431.5,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh9",
+      "right_px": 506.1,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh11",
+      "right_px": 449.3,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh12",
+      "right_px": 540.6,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh15",
+      "right_px": 393.0,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 15,
+      "slot": "s03_sh16",
+      "right_px": 598.8,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 16,
+      "slot": "s53_sh2",
+      "right_px": 329.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 16,
+      "slot": "s53_sh3",
+      "right_px": 604.6,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 16,
+      "slot": "s53_sh6",
+      "right_px": 410.7,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 16,
+      "slot": "s53_sh7",
+      "right_px": 508.2,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 16,
+      "slot": "s53_sh9",
+      "right_px": 341.0,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 17,
+      "slot": "s53_sh2",
+      "right_px": 329.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 17,
+      "slot": "s53_sh3",
+      "right_px": 609.7,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 17,
+      "slot": "s53_sh6",
+      "right_px": 392.3,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 17,
+      "slot": "s53_sh7",
+      "right_px": 521.5,
+      "bottom_px": 604.3
+    },
+    {
+      "slide": 17,
+      "slot": "s53_sh9",
+      "right_px": 402.4,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh3",
+      "right_px": 480.4,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh5",
+      "right_px": 253.5,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh6",
+      "right_px": 647.5,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh8",
+      "right_px": 274.2,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh9",
+      "right_px": 619.1,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh11",
+      "right_px": 487.1,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh12",
+      "right_px": 736.3,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh15",
+      "right_px": 563.3,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 18,
+      "slot": "s03_sh16",
+      "right_px": 685.7,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 19,
+      "slot": "s53_sh2",
+      "right_px": 400.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 19,
+      "slot": "s53_sh3",
+      "right_px": 649.0,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 19,
+      "slot": "s53_sh6",
+      "right_px": 433.4,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 19,
+      "slot": "s53_sh7",
+      "right_px": 601.0,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 19,
+      "slot": "s53_sh9",
+      "right_px": 322.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 20,
+      "slot": "s53_sh2",
+      "right_px": 400.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 20,
+      "slot": "s53_sh3",
+      "right_px": 616.1,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 20,
+      "slot": "s53_sh6",
+      "right_px": 357.1,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 20,
+      "slot": "s53_sh7",
+      "right_px": 614.2,
+      "bottom_px": 575.0
+    },
+    {
+      "slide": 20,
+      "slot": "s53_sh9",
+      "right_px": 353.7,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 21,
+      "slot": "s53_sh2",
+      "right_px": 400.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 21,
+      "slot": "s53_sh3",
+      "right_px": 624.1,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 21,
+      "slot": "s53_sh6",
+      "right_px": 450.8,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 21,
+      "slot": "s53_sh7",
+      "right_px": 481.7,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 21,
+      "slot": "s53_sh9",
+      "right_px": 374.0,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh3",
+      "right_px": 480.4,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh5",
+      "right_px": 359.8,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh6",
+      "right_px": 523.9,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh8",
+      "right_px": 318.6,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh9",
+      "right_px": 553.4,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh11",
+      "right_px": 557.8,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh12",
+      "right_px": 709.7,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh15",
+      "right_px": 426.7,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 22,
+      "slot": "s03_sh16",
+      "right_px": 803.6,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 23,
+      "slot": "s53_sh2",
+      "right_px": 260.3,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 23,
+      "slot": "s53_sh3",
+      "right_px": 566.6,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 23,
+      "slot": "s53_sh6",
+      "right_px": 460.5,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 23,
+      "slot": "s53_sh7",
+      "right_px": 548.0,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 23,
+      "slot": "s53_sh9",
+      "right_px": 401.2,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh3",
+      "right_px": 299.8,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh5",
+      "right_px": 461.4,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh6",
+      "right_px": 743.7,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh8",
+      "right_px": 267.1,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh9",
+      "right_px": 706.2,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh11",
+      "right_px": 206.9,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh12",
+      "right_px": 667.0,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh15",
+      "right_px": 480.4,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 24,
+      "slot": "s03_sh16",
+      "right_px": 813.7,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 25,
+      "slot": "s53_sh2",
+      "right_px": 260.3,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 25,
+      "slot": "s53_sh3",
+      "right_px": 576.4,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 25,
+      "slot": "s53_sh6",
+      "right_px": 450.3,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 25,
+      "slot": "s53_sh7",
+      "right_px": 481.7,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 25,
+      "slot": "s53_sh9",
+      "right_px": 357.7,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 26,
+      "slot": "s53_sh2",
+      "right_px": 260.3,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 26,
+      "slot": "s53_sh3",
+      "right_px": 656.1,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 26,
+      "slot": "s53_sh6",
+      "right_px": 468.8,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 26,
+      "slot": "s53_sh7",
+      "right_px": 587.7,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 26,
+      "slot": "s53_sh9",
+      "right_px": 348.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 27,
+      "slot": "s53_sh2",
+      "right_px": 424.1,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 27,
+      "slot": "s53_sh3",
+      "right_px": 721.4,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 27,
+      "slot": "s53_sh6",
+      "right_px": 427.1,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 27,
+      "slot": "s53_sh7",
+      "right_px": 587.7,
+      "bottom_px": 604.3
+    },
+    {
+      "slide": 27,
+      "slot": "s53_sh9",
+      "right_px": 274.4,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 28,
+      "slot": "s53_sh2",
+      "right_px": 424.1,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 28,
+      "slot": "s53_sh3",
+      "right_px": 715.9,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 28,
+      "slot": "s53_sh6",
+      "right_px": 467.5,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 28,
+      "slot": "s53_sh7",
+      "right_px": 574.5,
+      "bottom_px": 604.3
+    },
+    {
+      "slide": 28,
+      "slot": "s53_sh9",
+      "right_px": 366.6,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 29,
+      "slot": "s53_sh2",
+      "right_px": 424.1,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 29,
+      "slot": "s53_sh3",
+      "right_px": 615.5,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 29,
+      "slot": "s53_sh6",
+      "right_px": 437.2,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 29,
+      "slot": "s53_sh7",
+      "right_px": 534.7,
+      "bottom_px": 516.4
+    },
+    {
+      "slide": 29,
+      "slot": "s53_sh9",
+      "right_px": 365.3,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh3",
+      "right_px": 510.4,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh5",
+      "right_px": 452.8,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh6",
+      "right_px": 667.4,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh8",
+      "right_px": 494.7,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh9",
+      "right_px": 762.6,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh11",
+      "right_px": 488.0,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh12",
+      "right_px": 678.3,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh15",
+      "right_px": 472.3,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 30,
+      "slot": "s03_sh16",
+      "right_px": 708.9,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 31,
+      "slot": "s53_sh2",
+      "right_px": 588.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 31,
+      "slot": "s53_sh3",
+      "right_px": 686.8,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 31,
+      "slot": "s53_sh6",
+      "right_px": 360.4,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 31,
+      "slot": "s53_sh7",
+      "right_px": 561.2,
+      "bottom_px": 399.2
+    },
+    {
+      "slide": 31,
+      "slot": "s53_sh9",
+      "right_px": 367.5,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 32,
+      "slot": "s53_sh2",
+      "right_px": 588.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 32,
+      "slot": "s53_sh3",
+      "right_px": 624.8,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 32,
+      "slot": "s53_sh6",
+      "right_px": 345.2,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 32,
+      "slot": "s53_sh7",
+      "right_px": 561.2,
+      "bottom_px": 516.4
+    },
+    {
+      "slide": 32,
+      "slot": "s53_sh9",
+      "right_px": 298.3,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 33,
+      "slot": "s53_sh2",
+      "right_px": 588.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 33,
+      "slot": "s53_sh3",
+      "right_px": 610.3,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 33,
+      "slot": "s53_sh6",
+      "right_px": 488.5,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 33,
+      "slot": "s53_sh7",
+      "right_px": 508.2,
+      "bottom_px": 545.7
+    },
+    {
+      "slide": 33,
+      "slot": "s53_sh9",
+      "right_px": 325.0,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh3",
+      "right_px": 722.2,
+      "bottom_px": 58.4
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh5",
+      "right_px": 447.5,
+      "bottom_px": 159.2
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh6",
+      "right_px": 747.2,
+      "bottom_px": 204.6
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh8",
+      "right_px": 356.2,
+      "bottom_px": 335.2
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh9",
+      "right_px": 694.7,
+      "bottom_px": 380.6
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh11",
+      "right_px": 393.4,
+      "bottom_px": 489.2
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh12",
+      "right_px": 582.7,
+      "bottom_px": 534.6
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh15",
+      "right_px": 439.1,
+      "bottom_px": 655.6
+    },
+    {
+      "slide": 34,
+      "slot": "s03_sh16",
+      "right_px": 739.8,
+      "bottom_px": 701.6
+    },
+    {
+      "slide": 35,
+      "slot": "s53_sh2",
+      "right_px": 588.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 35,
+      "slot": "s53_sh3",
+      "right_px": 634.2,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 35,
+      "slot": "s53_sh6",
+      "right_px": 406.6,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 35,
+      "slot": "s53_sh7",
+      "right_px": 653.9,
+      "bottom_px": 457.8
+    },
+    {
+      "slide": 35,
+      "slot": "s53_sh9",
+      "right_px": 418.1,
+      "bottom_px": 696.3
+    },
+    {
+      "slide": 36,
+      "slot": "s53_sh2",
+      "right_px": 588.8,
+      "bottom_px": 91.2
+    },
+    {
+      "slide": 36,
+      "slot": "s53_sh3",
+      "right_px": 703.8,
+      "bottom_px": 169.6
+    },
+    {
+      "slide": 36,
+      "slot": "s53_sh6",
+      "right_px": 390.9,
+      "bottom_px": 288.0
+    },
+    {
+      "slide": 36,
+      "slot": "s53_sh7",
+      "right_px": 627.5,
+      "bottom_px": 399.2
+    },
+    {
+      "slide": 36,
+      "slot": "s53_sh9",
+      "right_px": 342.2,
+      "bottom_px": 696.3
+    }
+  ],
+  "measurement": "DejaVu fallback font metrics; not an Office render."
+}

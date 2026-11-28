@@ -1,0 +1,116 @@
+
+=== 2026-11-28T22:16:23.577Z NOTE id=d9f78f65634e ===
+Project initialized: profile=default; path=/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129
+
+=== 2026-11-28T22:16:29.088Z PYTHON run=bfa35129451b ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/usr/bin/python3", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/project_manager.py", "import-sources", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129", "/home/zyr/myCode/ppt-master/projects/course-rocq/Basics.pptx", "/home/zyr/myCode/ppt-master/projects/course-rocq/lf/Induction.html", "/home/zyr/myCode/ppt-master/projects/course-rocq/lf/Induction.v", "/home/zyr/myCode/ppt-master/projects/course-rocq/build.md", "--copy"]
+
+=== 2026-11-28T22:16:29.298Z PYTHON run=98527d3a717c ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/usr/bin/python3", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/pptx_intake.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis"]
+stderr:
+  PPTX intake -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis
+    identity: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.identity.json
+    slide_library: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.slide_library.json
+    source_profile: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/source_profile.json
+=== 2026-11-28T22:16:29.485Z END run=98527d3a717c elapsed_ms=186 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-11-28T22:16:29.567Z PYTHON run=37d6f57b6fad ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/usr/bin/python3", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.md"]
+stderr:
+  Traceback (most recent call last):
+    File "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", line 53, in <module>
+      from pptx import Presentation
+  ModuleNotFoundError: No module named 'pptx'
+=== 2026-11-28T22:16:29.646Z END run=37d6f57b6fad elapsed_ms=78 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-11-28T22:16:29.716Z PYTHON run=24c305335235 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/usr/bin/python3", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/doc_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Induction.html", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Induction.md"]
+stdout:
+  [ERROR] markdownify not installed. Run: pip install markdownify
+=== 2026-11-28T22:16:29.717Z END run=24c305335235 elapsed_ms=0 output_lines=2 retained=1 omitted=1 ===
+stdout:
+  [OK] Imported sources into: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129
+  [ERROR] markdownify not installed. Run: pip install markdownify)
+=== 2026-11-28T22:16:29.723Z END run=bfa35129451b elapsed_ms=634 output_lines=19 retained=2 omitted=17 ===
+
+=== 2026-11-28T22:16:36.131Z PYTHON run=23f7e067893d ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/usr/bin/python3", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "analyze", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.slide_library.json"]
+stderr:
+  Analyzed 64 slides -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.slide_library.json
+=== 2026-11-28T22:16:36.290Z END run=23f7e067893d elapsed_ms=159 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-28T22:16:53.980Z PYTHON run=179f5d38e415 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/project_manager.py", "import-sources", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129", "/home/zyr/myCode/ppt-master/projects/course-rocq/Basics.pptx", "/home/zyr/myCode/ppt-master/projects/course-rocq/lf/Induction.html", "--copy"]
+
+=== 2026-11-28T22:16:54.391Z PYTHON run=689bb08d5f71 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/pptx_intake.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics_2.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis"]
+stderr:
+  PPTX intake -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis
+    identity: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics_2.identity.json
+    slide_library: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics_2.slide_library.json
+    source_profile: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/source_profile.json
+=== 2026-11-28T22:16:54.558Z END run=689bb08d5f71 elapsed_ms=167 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-11-28T22:16:54.638Z PYTHON run=ffd7a2c76aec ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics_2.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics_2.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics_2.md
+=== 2026-11-28T22:16:54.900Z END run=ffd7a2c76aec elapsed_ms=261 output_lines=3 retained=1 omitted=2 ===
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics_2.md
+
+=== 2026-11-28T22:16:54.971Z PYTHON run=07a5f4e7ed30 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/doc_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Induction_2.html", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Induction_2.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Induction_2.md (45 KB)
+=== 2026-11-28T22:16:55.146Z END run=07a5f4e7ed30 elapsed_ms=175 output_lines=3 retained=1 omitted=2 ===
+=== 2026-11-28T22:16:55.158Z END run=179f5d38e415 elapsed_ms=1177 output_lines=15 retained=1 omitted=14 ===
+
+=== 2026-11-28T22:19:14.495Z PYTHON run=737dcb801938 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "check-plan", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.slide_library.json", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/check_report.json"]
+stderr:
+  Check report -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/check_report.json
+=== 2026-11-28T22:19:14.623Z END run=737dcb801938 elapsed_ms=128 output_lines=27 retained=1 omitted=26 ===
+
+=== 2026-11-28T22:20:01.169Z PYTHON run=d23bab0c7d13 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "check-plan", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.slide_library.json", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/check_report.json"]
+stderr:
+  Check report -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/check_report.json
+=== 2026-11-28T22:20:01.292Z END run=d23bab0c7d13 elapsed_ms=122 output_lines=27 retained=1 omitted=26 ===
+
+=== 2026-11-28T22:20:12.246Z PYTHON run=1130b0cb7e08 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "check-plan", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/Basics.slide_library.json", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/check_report.json"]
+stderr:
+  Check report -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/check_report.json
+=== 2026-11-28T22:20:12.371Z END run=1130b0cb7e08 elapsed_ms=125 output_lines=26 retained=1 omitted=25 ===
+
+=== 2026-11-28T22:22:47.462Z PYTHON run=c70c4367dd42 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "apply", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.pptx", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/exports/induction.pptx"]
+stderr:
+  Template-filled PPTX -> /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/exports/induction_20261129_062247.pptx
+=== 2026-11-28T22:22:47.689Z END run=c70c4367dd42 elapsed_ms=226 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-11-28T22:24:21.562Z PYTHON run=1cdca85c41d4 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "validate", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129"]
+
+=== 2026-11-28T22:24:21.762Z PYTHON run=b54e54ee5b4a ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/exports/induction_20261129_062247.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/validation/readback.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/validation/readback.md
+=== 2026-11-28T22:24:22.008Z END run=b54e54ee5b4a elapsed_ms=246 output_lines=3 retained=1 omitted=2 ===
+=== 2026-11-28T22:24:22.038Z END run=1cdca85c41d4 elapsed_ms=475 output_lines=3 retained=0 omitted=3 ===

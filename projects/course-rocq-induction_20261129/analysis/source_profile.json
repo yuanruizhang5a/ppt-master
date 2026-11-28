@@ -1,0 +1,1078 @@
+{
+  "schema": "pptx_intake_index.v1",
+  "deck_count": 2,
+  "decks": [
+    {
+      "schema": "pptx_intake_profile.v1",
+      "stem": "Basics",
+      "source_pptx": "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.pptx",
+      "slide_count": 64,
+      "usage_contract": {
+        "standard_generation": "Use identity and slide-library fields as source facts and recommendation candidates only; do not preserve original page count, order, or coordinates unless the user selected the beautify profile or Fill Native PPTX route.",
+        "beautify": "Promote source text, page order, page count, colors, fonts, and font sizes into locked constraints after user confirmation.",
+        "template_fill": "Use slide slots, tables, charts, diagrams, and geometry as the native PPTX fill contract; diagrams are inventory-only and remain unchanged."
+      },
+      "artifacts": {
+        "identity": "Basics.identity.json",
+        "slide_library": "Basics.slide_library.json"
+      },
+      "canvas": {
+        "width_px": 1024,
+        "height_px": 768,
+        "aspect": 1.3333
+      },
+      "identity": {
+        "theme_palette": {
+          "background": "#FFFFFF",
+          "background_alt": "#F5F5F8",
+          "text": "#171717",
+          "text_alt": "#1F497D",
+          "hyperlink": "#262686",
+          "accent1": "#3333B2",
+          "accent2": "#262686",
+          "accent3": "#006B2D",
+          "accent4": "#3333B2",
+          "accent5": "#B42318",
+          "accent6": "#D6D6E5",
+          "primary": "#3333B2"
+        },
+        "theme_fonts": {
+          "title": {
+            "latin": "Arial",
+            "ea": "Microsoft YaHei",
+            "cs": "Arial",
+            "scripts": {
+              "Jpan": "Microsoft YaHei",
+              "Hang": "Microsoft YaHei",
+              "Hans": "Microsoft YaHei",
+              "Hant": "Microsoft YaHei"
+            }
+          },
+          "body": {
+            "latin": "Arial",
+            "ea": "Microsoft YaHei",
+            "cs": "Arial",
+            "scripts": {
+              "Jpan": "Microsoft YaHei",
+              "Hang": "Microsoft YaHei",
+              "Hans": "Microsoft YaHei",
+              "Hant": "Microsoft YaHei"
+            }
+          }
+        },
+        "theme_sizes": {
+          "title": 27.0,
+          "body": 18.0,
+          "body_levels": [
+            18.0,
+            17.0,
+            16.0,
+            14.5,
+            13.5,
+            12.5,
+            11.0,
+            10.0,
+            9.0
+          ]
+        },
+        "observed_colors": [
+          {
+            "value": "#FFFFFF",
+            "count": 37
+          },
+          {
+            "value": "#EDF5EF",
+            "count": 10
+          }
+        ],
+        "observed_fonts": {
+          "latin": [
+            {
+              "value": "Consolas",
+              "count": 451
+            }
+          ],
+          "ea": [
+            {
+              "value": "Consolas",
+              "count": 451
+            }
+          ]
+        },
+        "observed_sizes_pt": [
+          {
+            "value": 16.5,
+            "count": 492
+          },
+          {
+            "value": 18.0,
+            "count": 180
+          },
+          {
+            "value": 15.0,
+            "count": 86
+          },
+          {
+            "value": 21.0,
+            "count": 51
+          },
+          {
+            "value": 27.0,
+            "count": 38
+          },
+          {
+            "value": 42.0,
+            "count": 1
+          }
+        ],
+        "layout_sizes_pt": []
+      },
+      "structure": {
+        "canvas_px": {
+          "width": 1024,
+          "height": 768
+        },
+        "page_types": [
+          {
+            "slide_index": 1,
+            "page_type": "cover_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 2,
+            "page_type": "content_candidate",
+            "slot_count": 11,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 3,
+            "page_type": "content_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 4,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 5,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 6,
+            "page_type": "content_candidate",
+            "slot_count": 10,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 7,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 8,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 9,
+            "page_type": "content_candidate",
+            "slot_count": 24,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 10,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 11,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 12,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 13,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 14,
+            "page_type": "toc_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 15,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 16,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 17,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 18,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 19,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 20,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 21,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 22,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 23,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 24,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 25,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 26,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 27,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 28,
+            "page_type": "chapter_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 29,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 30,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 31,
+            "page_type": "content_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 32,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 33,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 34,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 35,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 36,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 37,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 38,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 39,
+            "page_type": "content_candidate",
+            "slot_count": 3,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 40,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 41,
+            "page_type": "content_candidate",
+            "slot_count": 3,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 42,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 43,
+            "page_type": "content_candidate",
+            "slot_count": 10,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 44,
+            "page_type": "chapter_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 45,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 46,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 47,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 48,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 49,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 50,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 51,
+            "page_type": "content_candidate",
+            "slot_count": 17,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 52,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 53,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 54,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 55,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 56,
+            "page_type": "content_candidate",
+            "slot_count": 24,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 57,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 58,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 59,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 60,
+            "page_type": "content_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 61,
+            "page_type": "chapter_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 62,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 63,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 64,
+            "page_type": "ending_candidate",
+            "slot_count": 10,
+            "diagram_count": 0
+          }
+        ]
+      },
+      "tables": {
+        "table_count": 0,
+        "tables": []
+      },
+      "charts": {
+        "chart_count": 0,
+        "series_count": 0,
+        "multi_plot_chart_count": 0,
+        "charts": []
+      },
+      "diagrams": {
+        "diagram_count": 0,
+        "text_item_count": 0,
+        "unreadable_count": 0,
+        "warning_count": 0,
+        "slides_with_diagrams": [],
+        "diagrams": []
+      }
+    },
+    {
+      "schema": "pptx_intake_profile.v1",
+      "stem": "Basics_2",
+      "source_pptx": "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics_2.pptx",
+      "slide_count": 64,
+      "usage_contract": {
+        "standard_generation": "Use identity and slide-library fields as source facts and recommendation candidates only; do not preserve original page count, order, or coordinates unless the user selected the beautify profile or Fill Native PPTX route.",
+        "beautify": "Promote source text, page order, page count, colors, fonts, and font sizes into locked constraints after user confirmation.",
+        "template_fill": "Use slide slots, tables, charts, diagrams, and geometry as the native PPTX fill contract; diagrams are inventory-only and remain unchanged."
+      },
+      "artifacts": {
+        "identity": "Basics_2.identity.json",
+        "slide_library": "Basics_2.slide_library.json"
+      },
+      "canvas": {
+        "width_px": 1024,
+        "height_px": 768,
+        "aspect": 1.3333
+      },
+      "identity": {
+        "theme_palette": {
+          "background": "#FFFFFF",
+          "background_alt": "#F5F5F8",
+          "text": "#171717",
+          "text_alt": "#1F497D",
+          "hyperlink": "#262686",
+          "accent1": "#3333B2",
+          "accent2": "#262686",
+          "accent3": "#006B2D",
+          "accent4": "#3333B2",
+          "accent5": "#B42318",
+          "accent6": "#D6D6E5",
+          "primary": "#3333B2"
+        },
+        "theme_fonts": {
+          "title": {
+            "latin": "Arial",
+            "ea": "Microsoft YaHei",
+            "cs": "Arial",
+            "scripts": {
+              "Jpan": "Microsoft YaHei",
+              "Hang": "Microsoft YaHei",
+              "Hans": "Microsoft YaHei",
+              "Hant": "Microsoft YaHei"
+            }
+          },
+          "body": {
+            "latin": "Arial",
+            "ea": "Microsoft YaHei",
+            "cs": "Arial",
+            "scripts": {
+              "Jpan": "Microsoft YaHei",
+              "Hang": "Microsoft YaHei",
+              "Hans": "Microsoft YaHei",
+              "Hant": "Microsoft YaHei"
+            }
+          }
+        },
+        "theme_sizes": {
+          "title": 27.0,
+          "body": 18.0,
+          "body_levels": [
+            18.0,
+            17.0,
+            16.0,
+            14.5,
+            13.5,
+            12.5,
+            11.0,
+            10.0,
+            9.0
+          ]
+        },
+        "observed_colors": [
+          {
+            "value": "#FFFFFF",
+            "count": 37
+          },
+          {
+            "value": "#EDF5EF",
+            "count": 10
+          }
+        ],
+        "observed_fonts": {
+          "latin": [
+            {
+              "value": "Consolas",
+              "count": 451
+            }
+          ],
+          "ea": [
+            {
+              "value": "Consolas",
+              "count": 451
+            }
+          ]
+        },
+        "observed_sizes_pt": [
+          {
+            "value": 16.5,
+            "count": 492
+          },
+          {
+            "value": 18.0,
+            "count": 180
+          },
+          {
+            "value": 15.0,
+            "count": 86
+          },
+          {
+            "value": 21.0,
+            "count": 51
+          },
+          {
+            "value": 27.0,
+            "count": 38
+          },
+          {
+            "value": 42.0,
+            "count": 1
+          }
+        ],
+        "layout_sizes_pt": []
+      },
+      "structure": {
+        "canvas_px": {
+          "width": 1024,
+          "height": 768
+        },
+        "page_types": [
+          {
+            "slide_index": 1,
+            "page_type": "cover_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 2,
+            "page_type": "content_candidate",
+            "slot_count": 11,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 3,
+            "page_type": "content_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 4,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 5,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 6,
+            "page_type": "content_candidate",
+            "slot_count": 10,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 7,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 8,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 9,
+            "page_type": "content_candidate",
+            "slot_count": 24,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 10,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 11,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 12,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 13,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 14,
+            "page_type": "toc_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 15,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 16,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 17,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 18,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 19,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 20,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 21,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 22,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 23,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 24,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 25,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 26,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 27,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 28,
+            "page_type": "chapter_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 29,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 30,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 31,
+            "page_type": "content_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 32,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 33,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 34,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 35,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 36,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 37,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 38,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 39,
+            "page_type": "content_candidate",
+            "slot_count": 3,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 40,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 41,
+            "page_type": "content_candidate",
+            "slot_count": 3,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 42,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 43,
+            "page_type": "content_candidate",
+            "slot_count": 10,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 44,
+            "page_type": "chapter_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 45,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 46,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 47,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 48,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 49,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 50,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 51,
+            "page_type": "content_candidate",
+            "slot_count": 17,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 52,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 53,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 54,
+            "page_type": "content_candidate",
+            "slot_count": 4,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 55,
+            "page_type": "content_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 56,
+            "page_type": "content_candidate",
+            "slot_count": 24,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 57,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 58,
+            "page_type": "content_candidate",
+            "slot_count": 5,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 59,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 60,
+            "page_type": "content_candidate",
+            "slot_count": 9,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 61,
+            "page_type": "chapter_candidate",
+            "slot_count": 7,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 62,
+            "page_type": "content_candidate",
+            "slot_count": 6,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 63,
+            "page_type": "content_candidate",
+            "slot_count": 8,
+            "diagram_count": 0
+          },
+          {
+            "slide_index": 64,
+            "page_type": "ending_candidate",
+            "slot_count": 10,
+            "diagram_count": 0
+          }
+        ]
+      },
+      "tables": {
+        "table_count": 0,
+        "tables": []
+      },
+      "charts": {
+        "chart_count": 0,
+        "series_count": 0,
+        "multi_plot_chart_count": 0,
+        "charts": []
+      },
+      "diagrams": {
+        "diagram_count": 0,
+        "text_item_count": 0,
+        "unreadable_count": 0,
+        "warning_count": 0,
+        "slides_with_diagrams": [],
+        "diagrams": []
+      }
+    }
+  ]
+}

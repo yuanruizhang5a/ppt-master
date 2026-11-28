@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "html",
+  "source": {
+    "path": "Induction_2.html",
+    "name": "Induction_2.html",
+    "suffix": ".html",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 123147
+  },
+  "outputs": {
+    "markdown": "Induction_2.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 718,
+    "char_count": 44871,
+    "heading_count": 20,
+    "table_count": 2,
+    "image_ref_count": 1,
+    "link_count": 489
+  },
+  "warnings": []
+}

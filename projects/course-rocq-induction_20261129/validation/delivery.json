@@ -1,0 +1,18 @@
+{
+  "delivered_file": "/home/zyr/myCode/ppt-master/projects/course-rocq/induction.pptx",
+  "slide_count": 36,
+  "native_sections": [
+    "Outline",
+    "Separate Compilation",
+    "Proof by Induction",
+    "Proofs Within Proofs",
+    "Formal vs. Informal Proof",
+    "More Exercises",
+    "Nat to Bin and Back to Nat",
+    "Bin to Nat and Back to Bin (Advanced)"
+  ],
+  "readback": "222 checks passed; no warnings or errors",
+  "package_integrity": "passed",
+  "editable_text_frames": 221,
+  "visual_render": "Office/LibreOffice rendering was unavailable; checked text geometry with fallback font metrics."
+}

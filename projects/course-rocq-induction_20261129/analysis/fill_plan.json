@@ -1,0 +1,1566 @@
+{
+  "schema": "template_fill_pptx_plan.v1",
+  "status": "confirmed",
+  "source_pptx": "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/sources/Basics.pptx",
+  "accepted_warnings": [],
+  "slides": [
+    {
+      "source_slide": 64,
+      "purpose": "Chapter outline",
+      "section": "Induction",
+      "source_references": [
+        "Induction.html: all h1.section headings"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Opening outline with a concluding panel",
+        "why_fit": "Chapter outline",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s64_sh3",
+          "text": "Induction: Proof by Induction"
+        },
+        {
+          "slot_id": "s64_sh5",
+          "text": "\u2022 Separate Compilation"
+        },
+        {
+          "slot_id": "s64_sh6",
+          "text": "\u2022 Proof by Induction"
+        },
+        {
+          "slot_id": "s64_sh7",
+          "text": "\u2022 Proofs Within Proofs"
+        },
+        {
+          "slot_id": "s64_sh8",
+          "text": "\u2022 Formal vs. Informal Proof"
+        },
+        {
+          "slot_id": "s64_sh9",
+          "text": "\u2022 More Exercises"
+        },
+        {
+          "slot_id": "s64_sh12",
+          "text": "\u2022 Binary numbers"
+        },
+        {
+          "slot_id": "s64_sh13",
+          "text": "\u2022 Nat to Bin and Back to Nat\n\u2022 Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s64_sh15",
+          "text": "\u2022 From recursive programs to proofs."
+        },
+        {
+          "slot_id": "s64_sh16",
+          "text": "\u2022 Follow the seven chapter sections."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Import the previous chapter",
+      "section": "Separate Compilation",
+      "source_references": [
+        "Induction.v: Separate Compilation, import and logical path"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Import the previous chapter",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Separate Compilation"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Reuse the definitions from Basics.\n\u2022 Require loads compiled libraries."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Import the previous chapter"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "From LF Require Export Basics.\n\n(* _CoqProject *)\n-Q . LF"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Basics.v \u2192 Basics.vo\n\u2022 .vo is compiled code."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Build in dependency order",
+      "section": "Separate Compilation",
+      "source_references": [
+        "Induction.v: Separate Compilation, command-line build"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Build in dependency order",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Separate Compilation"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Map the current directory to LF.\n\u2022 Prefer make for dependencies."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Build in dependency order"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "rocq makefile -f _CoqProject *.v -o Makefile\nmake Basics.vo\nmake\n\n# Direct compilation alternative\nrocq compile -Q . LF Basics.v\nrocq compile -Q . LF Induction.v"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Regenerate Makefile when\n  source files change."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Compile from an IDE and diagnose failures",
+      "section": "Separate Compilation",
+      "source_references": [
+        "Induction.v: Separate Compilation, IDE choices and troubleshooting"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Compile from an IDE and diagnose failures",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Separate Compilation"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 IDE compilation"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Proof General: compile before Require.\n\u2022 CoqIDE: Compile Buffer."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 VSCode terminal"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Use make with the supplied project setup."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Rebuild stale dependents"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 Recompile Induction after changing Basics."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 Check rocq is on PATH."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 Use Print LoadPath. and check IDE/compiler versions."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Why simplification gets stuck",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: add_0_r_firsttry"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Why simplification gets stuck",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Addition inspects its first argument.\n\u2022 An unknown n blocks the match."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Why simplification gets stuck"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem add_0_r_firsttry :\n  forall n : nat, n + 0 = n.\nProof.\n  intros n.\n  simpl. (* no progress *)\nAbort."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 0 + n reduces.\n\u2022 n + 0 needs reasoning."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Why destruct is insufficient",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: add_0_r_secondtry and following explanation"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Why destruct is insufficient",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 The zero case closes immediately.\n\u2022 The successor case has a smaller unknown."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Why destruct is insufficient"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem add_0_r_secondtry :\n  forall n : nat, n + 0 = n.\nProof.\n  intros n. destruct n as [| n'] eqn:E.\n  - reflexivity.\n  - simpl. (* still stuck *)\nAbort."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Repeated case splits cannot\n  cover every natural number."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "The induction principle",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: principle of induction over natural numbers"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "The induction principle",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 Base case"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Establish P(0)."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 Inductive step"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Assume P(n') to establish P(S n')."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 General conclusion"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 P holds for every natural number."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 induction creates both obligations."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 The induction hypothesis supplies the missing fact."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Prove right identity for addition",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: add_0_r"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Prove right identity for addition",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Induct on the recursive argument n.\n\u2022 Rewrite with the induction hypothesis."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Prove right identity for addition"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem add_0_r :\n  forall n : nat, n + 0 = n.\nProof.\n  intros n. induction n as [| n' IHn'].\n  - reflexivity.\n  - simpl. rewrite -> IHn'.\n    reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 IHn' : n' + 0 = n'\n\u2022 The step reduces to it."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Read the generated proof state",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: explanation following add_0_r"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Read the generated proof state",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 Name both branches"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 [| n' IHn'] names the predecessor and its hypothesis."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 Zero branch"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 The goal 0 + 0 = 0 closes by reflexivity."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Successor branch"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 S (n' + 0) = S n' follows by rewriting IHn'."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 Prefer explicit, stable names."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 induction can introduce quantified variables itself."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Subtract a number from itself",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: minus_n_n"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Subtract a number from itself",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Subtraction recurses on constructors.\n\u2022 Its smaller case is the induction hypothesis."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Subtract a number from itself"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem minus_n_n : forall n,\n  minus n n = 0.\nProof.\n  intros n. induction n as [| n' IHn'].\n  - simpl. reflexivity.\n  - simpl. rewrite -> IHn'.\n    reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Match proof recursion\n  to program recursion."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Practice: basic induction",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: basic_induction"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Practice: basic induction",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Prove these properties by induction.\n\u2022 Reuse previously proved results."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Practice: basic induction"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "mul_0_r : forall n : nat, n * 0 = 0\n\nplus_n_Sm : forall n m : nat,\n  S (n + m) = n + S m\n\nadd_comm : forall n m : nat,\n  n + m = m + n\n\nadd_assoc : forall n m p : nat,\n  n + (m + p) = (n + m) + p"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Exercise: basic_induction\n\u2022 Statements; proofs to do."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Practice: doubling a number",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: double_plus"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Practice: doubling a number",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 double adds two successors at each step.\n\u2022 Relate its recursion to addition."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Practice: doubling a number"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Fixpoint double (n : nat) :=\n  match n with\n  | O => O\n  | S n' => S (S (double n'))\n  end.\n\nLemma double_plus :\n  forall n, double n = n + n.\nProof. (* exercise *) Admitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Exercise: double_plus\n\u2022 Choose a useful induction."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Practice: equality and parity",
+      "section": "Proof by Induction",
+      "source_references": [
+        "Induction.v: eqb_refl and even_S"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Practice: equality and parity",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proof by Induction"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 eqb_refl connects =? to boolean equality.\n\u2022 even recurses by two; induction advances by one."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Practice: equality and parity"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem eqb_refl : forall n : nat,\n  (n =? n) = true.\nProof. (* exercise *) Admitted.\n\nTheorem even_S : forall n : nat,\n  even (S n) = negb (even n).\nProof. (* optional *) Admitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 even_S gives a one-step\n  characterization of parity."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Prove a local fact in place",
+      "section": "Proofs Within Proofs",
+      "source_references": [
+        "Induction.v: mult_0_plus'"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Prove a local fact in place",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proofs Within Proofs"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Small helper facts need no global name.\n\u2022 replace changes a chosen expression."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Prove a local fact in place"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem mult_0_plus' : forall n m : nat,\n  (n + 0 + 0) * m = n * m.\nProof.\n  intros n m.\n  replace (n + 0 + 0) with n.\n  - reflexivity.\n  - rewrite add_comm. simpl.\n    rewrite add_comm. reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Main goal: n * m = n * m\n\u2022 Then justify the replacement."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Understand the two subgoals",
+      "section": "Proofs Within Proofs",
+      "source_references": [
+        "Induction.v: explanation of replace"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Understand the two subgoals",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Proofs Within Proofs"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 replace e1 with e2"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Select the exact expression to change."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 First: finish the main goal"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Continue with e2 substituted for e1."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Second: justify the change"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 Prove the equality required by replace."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 A small proof stays local."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 Bullets keep the two obligations separate."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "A rewrite can hit the wrong sum",
+      "section": "Proofs Within Proofs",
+      "source_references": [
+        "Induction.v: plus_rearrange_firsttry"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "A rewrite can hit the wrong sum",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proofs Within Proofs"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Only the first inner sum should change.\n\u2022 Unrestricted rewrite selects an outer match."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 A rewrite can hit the wrong sum"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem plus_rearrange_firsttry :\n  forall n m p q : nat,\n  (n + m) + (p + q) =\n  (m + n) + (p + q).\nProof.\n  intros n m p q.\n  rewrite add_comm.\nAbort."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Swapping the outer sum\n  does not finish the goal."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Target the intended inner sum",
+      "section": "Proofs Within Proofs",
+      "source_references": [
+        "Induction.v: plus_rearrange"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Target the intended inner sum",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Proofs Within Proofs"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Replace n + m with m + n explicitly.\n\u2022 Use add_comm to prove the local obligation."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Target the intended inner sum"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem plus_rearrange :\n  forall n m p q : nat,\n  (n + m) + (p + q) =\n  (m + n) + (p + q).\nProof.\n  intros n m p q.\n  replace (n + m) with (m + n).\n  - reflexivity.\n  - rewrite add_comm. reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Exact expression selection\n  makes the rewrite predictable."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "A proof is an act of communication",
+      "section": "Formal vs. Informal Proof",
+      "source_references": [
+        "Induction.v: Formal vs. Informal Proof, opening discussion"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "A proof is an act of communication",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Formal vs. Informal Proof"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 Formal proof"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Give Rocq a mechanically checkable derivation."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 Informal proof"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Give a human reader a convincing argument."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Detail depends on the reader"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 Shared conventions make mathematical prose reliable."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 Formal proofs ensure precise checking."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 Informal proofs explain the main ideas efficiently."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "A compact script hides proof state",
+      "section": "Formal vs. Informal Proof",
+      "source_references": [
+        "Induction.v: add_assoc'"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "A compact script hides proof state",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Formal vs. Informal Proof"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Rocq accepts a short tactic sequence.\n\u2022 Readers must reconstruct its context and goals."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 A compact script hides proof state"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem add_assoc' : forall n m p : nat,\n  n + (m + p) = (n + m) + p.\nProof.\n  intros n m p.\n  induction n as [| n' IHn'].\n  reflexivity.\n  simpl. rewrite IHn'. reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Tactics specify actions.\n\u2022 Goals remain implicit."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Make the two cases visible",
+      "section": "Formal vs. Informal Proof",
+      "source_references": [
+        "Induction.v: add_assoc''"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Make the two cases visible",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Formal vs. Informal Proof"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Comments and bullets reveal the structure.\n\u2022 A human still needs to infer each proof state."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Make the two cases visible"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem add_assoc'' : forall n m p : nat,\n  n + (m + p) = (n + m) + p.\nProof.\n  intros n m p.\n  induction n as [| n' IHn'].\n  - (* n = 0 *) reflexivity.\n  - (* n = S n' *)\n    simpl. rewrite IHn'. reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Same logical structure.\n\u2022 More visible organization."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Explain the mathematical argument",
+      "section": "Formal vs. Informal Proof",
+      "source_references": [
+        "Induction.v: informal proof of add_assoc"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Explain the mathematical argument",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Formal vs. Informal Proof"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Induct on n and state the current goal.\n\u2022 Show where the induction hypothesis applies."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Explain the mathematical argument"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Base: 0 + (m + p) = (0 + m) + p\nIH: n' + (m + p) = (n' + m) + p\nStep: (S n') + (m + p)\n       = ((S n') + m) + p\nBy the definition of +, show\n  S (n' + (m + p))\n  = S ((n' + m) + p).\nThis follows from the IH."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Informal prose makes\n  intermediate states explicit."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Practice explaining proofs to humans",
+      "section": "Formal vs. Informal Proof",
+      "source_references": [
+        "Induction.v: add_comm_informal and eqb_refl_informal"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Practice explaining proofs to humans",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Formal vs. Informal Proof"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 add_comm_informal"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Explain why addition is commutative."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 eqb_refl_informal"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Explain why (n =? n) = true for every n."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Follow the mathematical structure"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 State the base case, hypothesis, and successor goal."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 Both exercises are optional."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 Explain the argument rather than translating tactic names."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Shuffle addition before multiplication",
+      "section": "More Exercises",
+      "source_references": [
+        "Induction.v: mul_comm exercise"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Shuffle addition before multiplication",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "More Exercises"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Use replace to rearrange the inner sums.\n\u2022 This first exercise needs no induction."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Shuffle addition before multiplication"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem add_shuffle3 :\n  forall n m p : nat,\n  n + (m + p) = m + (n + p).\nProof. (* exercise *) Admitted.\n\nTheorem mul_comm : forall m n : nat,\n  m * n = n * m.\nProof. (* exercise *) Admitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 For mul_comm, seek a helper.\n\u2022 Hint: inspect n * (1 + k)."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Predict a method before writing tactics",
+      "section": "More Exercises",
+      "source_references": [
+        "Induction.v: more_exercises, planning instructions"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Predict a method before writing tactics",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "More Exercises"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 Simplification and rewriting"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Check whether definitions and known equalities suffice."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 Case analysis"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Use destruct when constructor cases settle the goal."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Induction"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 Seek a hypothesis for a recursively smaller input."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 Write down your prediction first."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 Then prove the statement and compare with the prediction."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Practice: comparisons and booleans",
+      "section": "More Exercises",
+      "source_references": [
+        "Induction.v: leb_refl, zero_neqb_S, andb_false_r, S_neqb_0"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Practice: comparisons and booleans",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "More Exercises"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Predict the method for each statement.\n\u2022 These belong to the optional exercise set."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Practice: comparisons and booleans"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "leb_refl : forall n : nat,\n  (n <=? n) = true\nzero_neqb_S : forall n : nat,\n  0 =? S n = false\nandb_false_r : forall b : bool,\n  andb b false = false\nS_neqb_0 : forall n : nat,\n  S n =? 0 = false"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Try a method deliberately.\n\u2022 Explain why it fits."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Practice: arithmetic and boolean logic",
+      "section": "More Exercises",
+      "source_references": [
+        "Induction.v: mult_1_l, all3_spec, mult_plus_distr_r, mult_assoc"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Practice: arithmetic and boolean logic",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "More Exercises"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Separate computation from recursive reasoning.\n\u2022 Build helper results when a proof needs them."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Practice: arithmetic and boolean logic"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "mult_1_l : forall n : nat, 1 * n = n\nall3_spec : forall b c : bool,\n  orb (andb b c)\n    (orb (negb b) (negb c)) = true\nmult_plus_distr_r : forall n m p : nat,\n  (n + m) * p = n * p + m * p\nmult_assoc : forall n m p : nat,\n  n * (m * p) = (n * m) * p"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Optional more_exercises\n\u2022 Preserve the statements."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Restore the binary representation",
+      "section": "Nat to Bin and Back to Nat",
+      "source_references": [
+        "Induction.v: Nat to Bin and Back to Nat, declarations and setup"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Restore the binary representation",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Nat to Bin and Back to Nat"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Reuse incr and bin_to_nat from Basics.\n\u2022 Tests checked examples; now prove general behavior."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Restore the binary representation"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Inductive bin : Type :=\n  | Z\n  | B0 (n : bin)\n  | B1 (n : bin).\n\n(* Restore your earlier definitions: *)\nFixpoint incr (m : bin) : bin.\nAdmitted.\nFixpoint bin_to_nat (m : bin) : nat.\nAdmitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Z: zero; B0: twice;\n  B1: twice plus one."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Increment commutes with conversion",
+      "section": "Nat to Bin and Back to Nat",
+      "source_references": [
+        "Induction.v: binary_commute and bin_to_nat_pres_incr"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Increment commutes with conversion",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Nat to Bin and Back to Nat"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Increment then convert, or convert then add one.\n\u2022 Both paths should produce the same natural number."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Increment commutes with conversion"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "      bin ------- incr -------> bin\n       |                         |\n  bin_to_nat                bin_to_nat\n       |                         |\n       v                         v\n      nat -------- S ----------> nat\n\nbin_to_nat_pres_incr : forall b : bin,\n  bin_to_nat (incr b) =\n  1 + bin_to_nat b"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Exercise: binary_commute\n\u2022 Revise definitions if useful."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Convert natural numbers to binary",
+      "section": "Nat to Bin and Back to Nat",
+      "source_references": [
+        "Induction.v: nat_bin_nat"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Convert natural numbers to binary",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Nat to Bin and Back to Nat"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Build a binary converter for unary inputs.\n\u2022 Keep the recursion simple for later induction."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Convert natural numbers to binary"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Fixpoint nat_to_bin (n : nat) : bin\n  (* supply the definition *).\nAdmitted.\n\nTheorem nat_bin_nat : forall n,\n  bin_to_nat (nat_to_bin n) = n.\nProof. (* exercise *) Admitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Natural \u2192 binary \u2192 natural\n  should preserve the input."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Let program structure guide the proof",
+      "section": "Nat to Bin and Back to Nat",
+      "source_references": [
+        "Induction.v: nat_bin_nat, explanatory hint"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Let program structure guide the proof",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Nat to Bin and Back to Nat"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 Induct on the input natural"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Match the proof cases to the converter recursion."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 Reuse the increment theorem"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 bin_to_nat_pres_incr connects increment and conversion."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Revisit an awkward definition"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 Complicated recursion can make induction harder."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 A test covers one chosen input."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 The theorem establishes the round trip for every n."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "The reverse round trip fails",
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "source_references": [
+        "Induction.v: bin_nat_bin_fails and explanation of equivalent bin values"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "The reverse round trip fails",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Different bin values may denote the same number.\n\u2022 Conversion need not recover the original syntax."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 The reverse round trip fails"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem bin_nat_bin_fails : forall b,\n  nat_to_bin (bin_to_nat b) = b.\nAbort."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Equivalent representations\n  motivate normalization."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Prepare doubling lemmas",
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "source_references": [
+        "Induction.v: double_bin, double_incr"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Prepare doubling lemmas",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Doubling links binary bits to unary arithmetic.\n\u2022 First establish the unary successor property."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Prepare doubling lemmas"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Lemma double_incr : forall n : nat,\n  double (S n) = S (S (double n)).\nProof. (* exercise *) Admitted.\n\nDefinition double_bin (b : bin) : bin\n  (* supply the definition *).\nAdmitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Exercise: double_bin\n\u2022 Keep zero canonical."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Check zero and increment compatibility",
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "source_references": [
+        "Induction.v: double_bin_zero, double_incr_bin, failure explanation prompt"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Check zero and increment compatibility",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 A correct binary doubler must preserve Z.\n\u2022 Relate doubling after incr to two increments."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Check zero and increment compatibility"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Example double_bin_zero :\n  double_bin Z = Z.\nProof. (* exercise *) Admitted.\n\nLemma double_incr_bin : forall b,\n  double_bin (incr b) =\n  incr (incr (double_bin b)).\nProof. (* exercise *) Admitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Think about equivalent\n  encodings of zero."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Choose one simplest representation",
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "source_references": [
+        "Induction.v: normalization rationale and bin_nat_bin exercise constraints"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Three explanation groups with takeaway",
+        "why_fit": "Choose one simplest representation",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh3",
+          "text": "Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "\u2022 Explain the failed theorem"
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "\u2022 Record why equivalent encodings need not be identical."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": "\u2022 Introduce normalize"
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": "\u2022 Select the simplest bin for the represented number."
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": "\u2022 Traverse each bit once"
+        },
+        {
+          "slot_id": "s03_sh12",
+          "text": "\u2022 Recurse to the end without looking ahead."
+        },
+        {
+          "slot_id": "s03_sh15",
+          "text": "\u2022 Use double_bin in normalize."
+        },
+        {
+          "slot_id": "s03_sh16",
+          "text": "\u2022 Do not implement it through bin_to_nat or nat_to_bin."
+        }
+      ]
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Define and check normalization",
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "source_references": [
+        "Induction.v: normalize and examples prompt"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Define and check normalization",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Keep the definition simple for the main proof.\n\u2022 Check intended behavior with Example proofs."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Define and check normalization"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Fixpoint normalize (b : bin) : bin\n  (* use double_bin; visit each bit once *).\nAdmitted.\n\n(* Add your own Example proofs here. *)"
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 Advanced exercise: bin_nat_bin\n\u2022 Test before proving."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    },
+    {
+      "source_slide": 53,
+      "purpose": "Prove the corrected round trip",
+      "section": "Bin to Nat and Back to Bin (Advanced)",
+      "source_references": [
+        "Induction.v: bin_nat_bin and final proof hints"
+      ],
+      "layout_rationale": {
+        "layout_pattern": "Intuition above an editable code panel",
+        "why_fit": "Prove the corrected round trip",
+        "risk": "Keep the source font sizes; use concise bullets and bounded code lines."
+      },
+      "replacements": [
+        {
+          "slot_id": "s53_sh2",
+          "text": "Bin to Nat and Back to Bin (Advanced)"
+        },
+        {
+          "slot_id": "s53_sh3",
+          "text": "\u2022 Recover the normalized representation.\n\u2022 Let stuck proof cases reveal missing helper lemmas."
+        },
+        {
+          "slot_id": "s53_sh6",
+          "text": "\u2022 Prove the corrected round trip"
+        },
+        {
+          "slot_id": "s53_sh7",
+          "text": "Theorem bin_nat_bin : forall b,\n  nat_to_bin (bin_to_nat b) = normalize b.\nProof. (* advanced exercise *) Admitted."
+        },
+        {
+          "slot_id": "s53_sh9",
+          "text": "\u2022 B0 and B1 need helpers.\n\u2022 Reuse double_incr_bin."
+        }
+      ],
+      "native_text_normalization": {
+        "required": true,
+        "reason": "The source code slot contains soft line breaks; rebuild the filled text as native paragraphs from the plan to prevent inherited blank lines.",
+        "preserve": "Source font, font size, color, code-panel background, and frame position."
+      }
+    }
+  ],
+  "confirmation": {
+    "source": "User continuation specified final filename and destination after reviewing the prepared plan.",
+    "output": "/home/zyr/myCode/ppt-master/projects/course-rocq/induction.pptx"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "template_fill_pptx_validate.v1",
+  "project": "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129",
+  "export": "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/exports/induction_20261129_062247.pptx",
+  "readback": "/home/zyr/myCode/ppt-master/projects/course-rocq-induction_20261129/validation/readback.md",
+  "summary": {
+    "ok": 222,
+    "warn": 0,
+    "error": 0
+  },
+  "results": []
+}
