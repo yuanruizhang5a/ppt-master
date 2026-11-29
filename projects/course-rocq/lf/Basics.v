@@ -961,7 +961,7 @@ Definition ltb (n m : nat) : bool
 Notation "x <? y" := (ltb x y) (at level 70) : nat_scope.
 
 Example test_ltb1:             (ltb 2 2) = false.
-(* FILL IN HERE *) Proof. simpl. reflexivity. Qed.
+(* FILL IN HERE *) Proof. simpl. unfold ltb. unfold negb. unfold leb. unfold andb. reflexivity. Qed.
 Example test_ltb2:             (ltb 2 4) = true.
 (* FILL IN HERE *) Proof. simpl. reflexivity. Qed.
 Example test_ltb3:             (ltb 4 2) = false.
@@ -1206,7 +1206,7 @@ Proof.
 Theorem plus_1_neq_0_firsttry : forall n : nat,
   (n + 1) =? 0 = false.
 Proof.
-  intros n.
+  intros n. 
   simpl.  (* does nothing! *)
 Abort.
 
@@ -1535,8 +1535,16 @@ Fixpoint plus' (n : nat) (m : nat) : nat :=
 
 (* FILL IN HERE
 
+Fixpoint f (n : nat) : nat :=
+  match n with
+  | 0 => 0
+  | S k => f (k + 0)
+  end.
+
     [] *)
 
+
+  
 (* ################################################################# *)
 (** * More Exercises *)
 
@@ -1601,7 +1609,7 @@ Theorem andb_eq_orb :
   b = c.
 Proof.
   (* FILL IN HERE *)
-  intros [] [].
+  intros [] []. 
   - simpl. reflexivity.
   - simpl. intros. rewrite -> H. reflexivity.
   - simpl. intros. rewrite -> H. reflexivity.
@@ -1848,7 +1856,15 @@ Theorem lower_letter_lowers:
     letter_comparison F l = Lt ->
     letter_comparison (lower_letter l) l = Lt.
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  intros.
+  destruct l.
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - rewrite <- H. simpl. reflexivity.
+Qed.
 
 (** [] *)
 
@@ -1870,49 +1886,74 @@ Proof.
 
     Our solution is under 10 lines of code total. *)
 Definition lower_grade (g : grade) : grade
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *):=
+  match g with
+  | Grade A Plus => Grade A Natural
+  | Grade A Natural => Grade A Minus
+  | Grade A Minus => Grade B Plus
+  | Grade B Plus => Grade B Natural
+  | Grade B Natural => Grade B Minus
+  | Grade B Minus => Grade C Plus
+  | Grade C Plus => Grade C Natural
+  | Grade C Natural => Grade C Minus
+  | Grade C Minus => Grade D Plus
+  | Grade D Plus => Grade D Natural
+  | Grade D Natural => Grade D Minus
+  | Grade D Minus => Grade F Plus
+  | Grade F Minus => Grade F Minus
+  | Grade F Natural => Grade F Minus
+  | Grade F Plus => Grade F Natural
+end.
 
 Example lower_grade_A_Plus :
   lower_grade (Grade A Plus) = (Grade A Natural).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.
 
 Example lower_grade_A_Natural :
   lower_grade (Grade A Natural) = (Grade A Minus).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.
 
 Example lower_grade_A_Minus :
   lower_grade (Grade A Minus) = (Grade B Plus).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.  
 
 Example lower_grade_B_Plus :
   lower_grade (Grade B Plus) = (Grade B Natural).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.  
 
 Example lower_grade_F_Natural :
   lower_grade (Grade F Natural) = (Grade F Minus).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.  
 
 Example lower_grade_twice :
   lower_grade (lower_grade (Grade B Minus)) = (Grade C Natural).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+simpl. reflexivity. Qed.  
 
 Example lower_grade_thrice :
   lower_grade (lower_grade (lower_grade (Grade B Minus))) = (Grade C Minus).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.  
 
 (** Rocq makes no distinction between an [Example] and a [Theorem]. We
     state the following as a [Theorem] only as a hint that we will use
     it in proofs below. *)
 Theorem lower_grade_F_Minus : lower_grade (Grade F Minus) = (Grade F Minus).
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  simpl. reflexivity. Qed.  
 
 (* GRADE_THEOREM 0.25: lower_grade_A_Plus *)
 (* GRADE_THEOREM 0.25: lower_grade_A_Natural *)
@@ -1942,7 +1983,26 @@ Theorem lower_grade_lowers :
     grade_comparison (Grade F Minus) g = Lt ->
     grade_comparison (lower_grade g) g = Lt.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. destruct g.
+  destruct l,m.
+  - simpl. reflexivity.  
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. reflexivity.  
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. reflexivity.  
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. reflexivity.  
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. reflexivity.  
+  - simpl. reflexivity.
+  - rewrite <- H. simpl. reflexivity.
+  Qed.
+
 
 (** [] *)
 
@@ -2058,10 +2118,19 @@ Inductive bin : Type :=
     binary numbers to unary numbers. *)
 
 Fixpoint incr (m:bin) : bin
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
-
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *) :=
+  match m with
+  | Z => B1 Z
+  | B0 n => B1 n
+  | B1 n => B0 (incr n)
+  end.
 Fixpoint bin_to_nat (m:bin) : nat
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *) :=
+  match m with
+  | Z => O
+  | B0 n => 2 * (bin_to_nat n)
+  | B1 n => S (2 * (bin_to_nat n))
+  end. 
 
 (** The following "unit tests" of your increment and binary-to-unary
     functions should pass after you have defined those functions correctly.
@@ -2070,27 +2139,41 @@ Fixpoint bin_to_nat (m:bin) : nat
     next chapter. *)
 
 Example test_bin_incr1 : (incr (B1 Z)) = B0 (B1 Z).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. 
+  simpl. reflexivity. Qed.
 
 Example test_bin_incr2 : (incr (B0 (B1 Z))) = B1 (B1 Z).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. 
+  simpl. reflexivity. Qed.
 
 Example test_bin_incr3 : (incr (B1 (B1 Z))) = B0 (B0 (B1 Z)).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. 
+  simpl. reflexivity. Qed.
 
 Example test_bin_incr4 : bin_to_nat (B0 (B1 Z)) = 2.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. 
+  simpl. reflexivity. Qed.
 
 Example test_bin_incr5 :
         bin_to_nat (incr (B1 Z)) = 1 + bin_to_nat (B1 Z).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof.
+  simpl. reflexivity. Qed.
 
 Example test_bin_incr6 :
         bin_to_nat (incr (incr (B1 Z))) = 2 + bin_to_nat (B1 Z).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof.
+  simpl. reflexivity. Qed.
 
 Example test_bin_incr7 : bin_to_nat (B0 (B0 (B0 (B1 Z)))) = 8.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof.
+  simpl. reflexivity. Qed.
 
 (** [] *)
 
