@@ -1189,6 +1189,7 @@ Proof.
   intros p.
   rewrite <- mult_n_Sm.
   rewrite <- mult_n_O.
+  simpl.
   reflexivity. Qed.
 
 (** [] *)
@@ -2058,7 +2059,11 @@ Theorem no_penalty_for_mostly_on_time :
     (late_days <? 9 = true) ->
     apply_late_policy late_days g = g.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. 
+  unfold apply_late_policy. rewrite -> H. 
+  reflexivity.
+  Qed.
 
 (** [] *)
 
@@ -2072,7 +2077,13 @@ Theorem grade_lowered_once :
     (late_days <? 17 = true) ->
     (apply_late_policy late_days g) = (lower_grade g).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  unfold apply_late_policy.
+  rewrite -> H.
+  rewrite -> H0.
+  reflexivity.
+  Qed.
 
 (** [] *)
 End LateDays.
