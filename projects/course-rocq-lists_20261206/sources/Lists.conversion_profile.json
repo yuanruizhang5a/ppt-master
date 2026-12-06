@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "html",
+  "source": {
+    "path": "Lists.html",
+    "name": "Lists.html",
+    "suffix": ".html",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 248541
+  },
+  "outputs": {
+    "markdown": "Lists.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 1230,
+    "char_count": 86345,
+    "heading_count": 37,
+    "table_count": 0,
+    "image_ref_count": 1,
+    "link_count": 1148
+  },
+  "warnings": []
+}

@@ -1,0 +1,325 @@
+{
+  "schema": "template_fill_pptx_validate.v1",
+  "project": "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206",
+  "export": "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists_20261206_152104.pptx",
+  "readback": "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md",
+  "summary": {
+    "ok": 269,
+    "warn": 52,
+    "error": 0
+  },
+  "results": [
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 1,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 2,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 3,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 4,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 5,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 6,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 7,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 8,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 9,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 10,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 11,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 12,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 13,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 14,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 15,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 16,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 17,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 18,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 19,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 20,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 21,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 22,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 23,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 24,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 25,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 26,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 27,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 28,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 29,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 30,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 31,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 32,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 33,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 34,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 35,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 36,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 37,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 38,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 39,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 40,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 41,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 42,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 43,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 44,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 45,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 46,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 47,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 48,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 49,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 50,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 51,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    },
+    {
+      "status": "WARN",
+      "code": "unexpected_notes_in_readback",
+      "plan_slide": 52,
+      "message": "read-back slide contains speaker notes although the plan slide has no notes field"
+    }
+  ]
+}

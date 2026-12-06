@@ -1,0 +1,2035 @@
+{
+  "schema": "template_fill_pptx_plan.v1",
+  "status": "confirmed",
+  "source_pptx": "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.pptx",
+  "slides": [
+    {
+      "source_slide": 1,
+      "purpose": "Chapter cover",
+      "section": "Lists",
+      "source_lines": "1-4",
+      "layout_rationale": {
+        "layout_pattern": "Chapter cover",
+        "why_fit": "Same course, chapter title and subtitle.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s01_sh2",
+          "text": "SOFTWARE FOUNDATIONS · LOGICAL FOUNDATIONS"
+        },
+        {
+          "slot_id": "s01_sh3",
+          "text": "Lists"
+        },
+        {
+          "slot_id": "s01_sh4",
+          "text": "Working with Structured Data"
+        },
+        {
+          "slot_id": "s01_sh6",
+          "text": "Pairs, lists, and proofs about their structure"
+        },
+        {
+          "slot_id": "s01_sh7",
+          "text": "Sources: Lists.html and Lists.v"
+        },
+        {
+          "slot_id": "s01_sh8",
+          "text": "Exercises remain unfinished"
+        },
+        {
+          "slot_id": "s01_sh10",
+          "text": "Lists.v · 1–4    01 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 2,
+      "purpose": "Chapter outline",
+      "section": "Lists",
+      "source_lines": "",
+      "layout_rationale": {
+        "layout_pattern": "Two-column outline",
+        "why_fit": "Left column holds the first three sections and their subordinate headings. Right column holds the final two sections.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s02_sh3",
+          "text": "Outline"
+        },
+        {
+          "slot_id": "s02_sh4",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s02_sh5",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s02_sh6",
+          "text": "Reasoning About Lists"
+        },
+        {
+          "slot_id": "s02_sh7",
+          "text": "Induction on Lists"
+        },
+        {
+          "slot_id": "s02_sh8",
+          "text": "Search"
+        },
+        {
+          "slot_id": "s02_sh9",
+          "text": "List Exercises, Part 1"
+        },
+        {
+          "slot_id": "s02_sh10",
+          "text": "List Exercises, Part 2"
+        },
+        {
+          "slot_id": "s02_sh11",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh12",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh13",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh14",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh15",
+          "text": "Options"
+        },
+        {
+          "slot_id": "s02_sh16",
+          "text": "Partial Maps"
+        },
+        {
+          "slot_id": "s02_sh17",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh18",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh19",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh20",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh21",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh22",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh23",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh24",
+          "text": ""
+        },
+        {
+          "slot_id": "s02_sh25",
+          "text": "Lists.html    02 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Build a pair",
+      "section": "Pairs of Numbers",
+      "source_lines": "3-20",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Build a pair"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "From LF Require Export Induction.\nModule NatList.\nInductive natprod : Type :=\n  | pair (n1 n2 : nat).\nCheck (pair 3 5) : natprod."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 3–20    03 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Import the previous chapter and open the NatList module.\nThe pair constructor packages exactly two natural numbers."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Project the two components",
+      "section": "Pairs of Numbers",
+      "source_lines": "21-36",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Project the two components"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Pattern matching opens the pair and gives each component a name.\nfst returns the first number, while snd returns the second."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Definition fst (p : natprod) : nat :=\n  match p with\n  | pair x y => x\n  end.\nDefinition snd (p : natprod) : nat :=\n  match p with\n  | pair x y => y\n  end.\nCompute (fst (pair 3 5))."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 21–36    04 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Use familiar pair notation",
+      "section": "Pairs of Numbers",
+      "source_lines": "37-65",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Use familiar pair notation"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "The notation (x,y) stands for pair x y.\nUse the same notation in expressions and patterns."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Notation \"( x , y )\" := (pair x y).\nCompute (fst (3,5)).\nDefinition fst' (p : natprod) : nat :=\n  match p with\n  | (x,y) => x\n  end.\nDefinition swap_pair (p : natprod) : natprod :=\n  match p with\n  | (x,y) => (y,x)\n  end."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 37–65    05 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Distinguish pair patterns from simultaneous matches",
+      "section": "Pairs of Numbers",
+      "source_lines": "66-97",
+      "layout_rationale": {
+        "layout_pattern": "Grouped explanation",
+        "why_fit": "Conceptual material needs prose rather than a code panel.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh2",
+          "text": "Distinguish pair patterns from simultaneous matches"
+        },
+        {
+          "slot_id": "s03_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "A pair pattern opens one value."
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "A simultaneous match examines two separate values."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh13",
+          "text": "Lists.v · 66–97    06 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "See where computation stops",
+      "section": "Pairs of Numbers",
+      "source_lines": "98-117",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "See where computation stops"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "With an explicit pair, reflexivity computes both projections.\nWith an unknown p, neither projection can inspect its constructor."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem surjective_pairing' : forall (n m : nat),\n  (n,m) = (fst (n,m), snd (n,m)).\nProof.\n  reflexivity. Qed.\nTheorem surjective_pairing_stuck : forall (p : natprod),\n  p = (fst p, snd p).\nProof.\n  simpl.\nAbort."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 98–117    07 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Expose the pair constructor",
+      "section": "Pairs of Numbers",
+      "source_lines": "118-129",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Expose the pair constructor"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem surjective_pairing : forall (p : natprod),\n  p = (fst p, snd p).\nProof.\n  intros p. destruct p as [n m]. simpl. reflexivity. Qed."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 118–129    08 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Use destruct to name the two components of p.\nOne constructor gives one subgoal."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Exercises on swapping",
+      "section": "Pairs of Numbers",
+      "source_lines": "130-144",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Exercises on swapping"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Pairs of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem snd_fst_is_swap : forall (p : natprod),\n  (snd p, fst p) = swap_pair p.\nProof. (* TODO *) Admitted.\nTheorem fst_swap_is_snd : forall (p : natprod),\n  fst (swap_pair p) = snd p.\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 130–144    09 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Compare swapped components with swap_pair.\nThe optional exercise asks what fst returns after a swap."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Build lists from nil and cons",
+      "section": "Lists of Numbers",
+      "source_lines": "145-158",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Build lists from nil and cons"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Inductive natlist : Type :=\n  | nil\n  | cons (n : nat) (l : natlist).\nDefinition mylist := cons 1 (cons 2 (cons 3 nil))."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 145–158    10 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "nil is empty, and cons adds a head to an existing list.\nThe tail is itself a natlist, so any finite list can be built this way."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Read list notation",
+      "section": "Lists of Numbers",
+      "source_lines": "159-208",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Read list notation"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Right associativity makes a :: b :: [] nest to the right.\nAddition binds more tightly than ::, so 1 + 2 :: [3] starts with 3."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Notation \"x :: l\" := (cons x l)\n                     (at level 60, right associativity).\nNotation \"[ ]\" := nil.\nNotation \"[ x ; .. ; y ]\" := (cons x .. (cons y nil) ..).\nDefinition mylist1 := 1 :: (2 :: (3 :: nil)).\nDefinition mylist2 := 1 :: 2 :: 3 :: nil.\nDefinition mylist3 := [1;2;3]."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 159–208    11 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Repeat a value",
+      "section": "Lists of Numbers",
+      "source_lines": "209-222",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Repeat a value"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Fixpoint repeat (n count : nat) : natlist :=\n  match count with\n  | O => nil\n  | S count' => n :: (repeat n count')\n  end."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 209–222    12 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "The number of copies determines the recursion.\nZero copies yields nil, while a successor adds one more copy."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Count the list cells",
+      "section": "Lists of Numbers",
+      "source_lines": "223-233",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Count the list cells"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Fixpoint length (l:natlist) : nat :=\n  match l with\n  | nil => O\n  | h :: t => S (length t)\n  end."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 223–233    13 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "length returns zero for nil.\nA cons cell adds one to the length of its tail."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Append two lists",
+      "section": "Lists of Numbers",
+      "source_lines": "234-257",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Append two lists"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Traverse only the first list.\nAt nil, return the second list and preserve its order."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint app (l1 l2 : natlist) : natlist :=\n  match l1 with\n  | nil => l2\n  | h :: t => h :: (app t l2)\n  end.\nNotation \"x ++ y\" := (app x y)\n                     (right associativity, at level 60)."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 234–257    14 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Read the head and tail",
+      "section": "Lists of Numbers",
+      "source_lines": "258-277",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Read the head and tail"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "hd needs a default value for an empty list.\ntl can return nil for an empty input."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Definition hd (default : nat) (l : natlist) : nat :=\n  match l with\n  | nil => default\n  | h :: t => h\n  end.\nDefinition tl (l : natlist) : natlist :=\n  match l with\n  | nil => nil\n  | h :: t => t\n  end."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 258–277    15 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Check ordinary and empty inputs",
+      "section": "Lists of Numbers",
+      "source_lines": "278-287",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Check ordinary and empty inputs"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Example test_hd1: hd 0 [1;2;3] = 1.\nProof. reflexivity. Qed.\nExample test_hd2: hd 0 [] = 0.\nProof. reflexivity. Qed.\nExample test_tl: tl [1;2;3] = [2;3].\nProof. reflexivity. Qed."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 278–287    16 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Test a nonempty head and tail.\nAlso test the fallback value for hd on nil."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on filtering and counting",
+      "section": "Lists of Numbers",
+      "source_lines": "288-329",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on filtering and counting"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Remove zeroes or keep only odd members without changing their order.\nCount the odd members using the result of filtering."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint nonzeros (l:natlist) : natlist\n  (* TODO *). Admitted.\nExample test_nonzeros:\n  nonzeros [0;1;0;2;3;0;0] = [1;2;3].\n  (* TODO *) Admitted.\nFixpoint oddmembers (l:natlist) : natlist\n  (* TODO *). Admitted.\nExample test_oddmembers:\n  oddmembers [0;1;0;2;3;0;0] = [1;3].\n  (* TODO *) Admitted.\nDefinition countoddmembers (l:natlist) : nat\n  (* TODO *). Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 288–329    17 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on interleaving",
+      "section": "Lists of Numbers",
+      "source_lines": "330-364",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on interleaving"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Take elements alternately from the two lists, then keep the leftovers.\nMatch both lists together if structural recursion is difficult to express."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint alternate (l1 l2 : natlist) : natlist\n  (* TODO *). Admitted.\nExample test_alternate1:\n  alternate [1;2;3] [4;5;6] = [1;4;2;5;3;6].\n  (* TODO *) Admitted.\nExample test_alternate2:\n  alternate [1] [4;5;6] = [1;4;5;6].\n  (* TODO *) Admitted.\nExample test_alternate4:\n  alternate [] [20;30] = [20;30].\n  (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 330–364    18 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Represent bags and count occurrences",
+      "section": "Lists of Numbers",
+      "source_lines": "365-387",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Represent bags and count occurrences"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "A bag is a multiset, so order is irrelevant and multiplicity matters.\nUse natlist as the representation and count every matching entry."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Definition bag := natlist.\nFixpoint count (v : nat) (s : bag) : nat\n  (* TODO *). Admitted.\nExample test_count1: count 1 [1;2;3;1;4;1] = 3.\n (* TODO *) Admitted.\nExample test_count2: count 6 [1;2;3;1;4;1] = 0.\n (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 365–387    19 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on bag operations",
+      "section": "Lists of Numbers",
+      "source_lines": "388-421",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on bag operations"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Reuse an existing function for bag sum.\nUse add to insert and member to test for a value."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Definition sum : bag -> bag -> bag\n  (* TODO *). Admitted.\nExample test_sum1: count 1 (sum [1;2;3] [1;4;1]) = 3.\n (* TODO *) Admitted.\nDefinition add (v : nat) (s : bag) : bag\n  (* TODO *). Admitted.\nFixpoint member (v : nat) (s : bag) : bool\n  (* TODO *). Admitted.\nExample test_member1: member 1 [1;4;1] = true.\n (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 388–421    20 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on removing one occurrence",
+      "section": "Lists of Numbers",
+      "source_lines": "422-450",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on removing one occurrence"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Remove at most one matching value.\nReturn the original bag when the value is absent."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint remove_one (v : nat) (s : bag) : bag\n  (* TODO *). Admitted.\nExample test_remove_one1:\n  count 5 (remove_one 5 [2;1;5;4;1]) = 0.\n  (* TODO *) Admitted.\nExample test_remove_one3:\n  count 4 (remove_one 5 [2;1;4;5;1;4]) = 2.\n  (* TODO *) Admitted.\nExample test_remove_one4:\n  count 5 (remove_one 5 [2;1;5;4;5;1;4]) = 1.\n  (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 422–450    21 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on removal and inclusion",
+      "section": "Lists of Numbers",
+      "source_lines": "451-471",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on removal and inclusion"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "remove_all discards every matching occurrence.\nincluded must respect how many times each number appears."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint remove_all (v:nat) (s:bag) : bag\n  (* TODO *). Admitted.\nExample test_remove_all1:  count 5 (remove_all 5 [2;1;5;4;1]) =\n  0.\n (* TODO *) Admitted.\nFixpoint included (s1 : bag) (s2 : bag) : bool\n  (* TODO *). Admitted.\nExample test_included1: included [1;2] [2;1;4;1] = true.\n (* TODO *) Admitted.\nExample test_included2: included [1;2;2] [2;1;4;1] = false.\n (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 451–471    22 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Exercise on the effect of adding",
+      "section": "Lists of Numbers",
+      "source_lines": "472-487",
+      "layout_rationale": {
+        "layout_pattern": "Grouped explanation",
+        "why_fit": "Conceptual material needs prose rather than a code panel.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh2",
+          "text": "Exercise on the effect of adding"
+        },
+        {
+          "slot_id": "s03_sh3",
+          "text": "Lists of Numbers"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "State how adding an element affects its count."
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "Leave the theorem statement and proof as student work."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh13",
+          "text": "Lists.v · 472–487    23 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Prove by evaluation",
+      "section": "Reasoning About Lists",
+      "source_lines": "488-503",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Prove by evaluation"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem nil_app : forall l : natlist,\n  [] ++ l = l.\nProof. reflexivity. Qed."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 488–503    24 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Append immediately inspects its first argument.\nAn empty first argument lets reflexivity close the goal."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Prove by cases",
+      "section": "Reasoning About Lists",
+      "source_lines": "504-531",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Prove by cases"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem tl_length_pred : forall l:natlist,\n  pred (length l) = length (tl l).\nProof.\n  intros l. destruct l as [| n l'].\n  - reflexivity.\n  - reflexivity.  Qed."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 504–531    25 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Split an unknown list into nil and cons.\nThe cons branch introduces both a head and a tail."
+        }
+      ]
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Choose the induction hypothesis",
+      "section": "Reasoning About Lists",
+      "source_lines": "532-564",
+      "layout_rationale": {
+        "layout_pattern": "Grouped explanation",
+        "why_fit": "Conceptual material needs prose rather than a code panel.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh2",
+          "text": "Choose the induction hypothesis"
+        },
+        {
+          "slot_id": "s03_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "Prove the property for nil, then for n :: l′ assuming it for l′."
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "Each tail is smaller, so the cases cover every finite list."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh13",
+          "text": "Lists.v · 532–564    26 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Prove append associativity",
+      "section": "Reasoning About Lists",
+      "source_lines": "565-583",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Prove append associativity"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem app_assoc : forall l1 l2 l3 : natlist,\n  (l1 ++ l2) ++ l3 = l1 ++ (l2 ++ l3).\nProof.\n  intros l1 l2 l3. induction l1 as [| n l1' IHl1'].\n  - reflexivity.\n  - simpl. rewrite -> IHl1'. reflexivity.  Qed."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 565–583    27 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Induct on the argument that append examines first.\nIn the cons case, simplify and rewrite using the hypothesis for the tail."
+        }
+      ]
+    },
+    {
+      "source_slide": 3,
+      "purpose": "Explain the same proof in words",
+      "section": "Reasoning About Lists",
+      "source_lines": "584-616",
+      "layout_rationale": {
+        "layout_pattern": "Grouped explanation",
+        "why_fit": "Conceptual material needs prose rather than a code panel.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s03_sh2",
+          "text": "Explain the same proof in words"
+        },
+        {
+          "slot_id": "s03_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s03_sh5",
+          "text": "For nil, unfold append on both sides."
+        },
+        {
+          "slot_id": "s03_sh6",
+          "text": "For cons, the heads match and the hypothesis equates the tails."
+        },
+        {
+          "slot_id": "s03_sh8",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh11",
+          "text": ""
+        },
+        {
+          "slot_id": "s03_sh13",
+          "text": "Lists.v · 584–616    28 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Diagnose a hypothesis that is too narrow",
+      "section": "Reasoning About Lists",
+      "source_lines": "617-641",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Diagnose a hypothesis that is too narrow"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "The original statement repeats the same count twice.\nThe step has unequal counts, outside the hypothesis."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem repeat_double_firsttry : forall c n: nat,\n  repeat n c ++ repeat n c = repeat n (c + c).\nProof.\n  intros c. induction c as [| c' IHc'].\n  - intros n. simpl. reflexivity.\n  - intros n. simpl.\nAbort."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 617–641    29 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Generalize the two counts",
+      "section": "Reasoning About Lists",
+      "source_lines": "642-655",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Generalize the two counts"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Give the two counts independent names.\nInduct on the first count and rewrite using the more general result."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem repeat_plus: forall c1 c2 n: nat,\n    repeat n c1 ++ repeat n c2 = repeat n (c1 + c2).\nProof.\n  intros c1 c2 n.\n  induction c1 as [| c1' IHc1'].\n  - simpl. reflexivity.\n  - simpl.\n    rewrite <- IHc1'.\n    reflexivity.\n  Qed."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 642–655    30 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Reverse a list",
+      "section": "Reasoning About Lists",
+      "source_lines": "656-672",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Reverse a list"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Fixpoint rev (l:natlist) : natlist :=\n  match l with\n  | nil => nil\n  | h :: t => rev t ++ [h]\n  end."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 656–672    31 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Reverse the tail before appending the old head as a singleton.\nReversing nil yields nil."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Find the missing fact about length",
+      "section": "Reasoning About Lists",
+      "source_lines": "673-695",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Find the missing fact about length"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "The goal is about appending a singleton to the reversed tail.\nThe induction hypothesis alone says nothing about length after append."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem rev_length_firsttry : forall l : natlist,\n  length (rev l) = length l.\nProof.\n  intros l. induction l as [| n l' IHl'].\n  - reflexivity.\n  - simpl.\n    rewrite <- IHl'.\nAbort."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 673–695    32 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "See why a narrow helper still gets stuck",
+      "section": "Reasoning About Lists",
+      "source_lines": "696-710",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "See why a narrow helper still gets stuck"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "A lemma for reversed lists still gives too narrow a hypothesis.\nLook for a statement that describes appending to any list."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem app_rev_length_S_firsttry: forall l n,\n  length (rev l ++ [n]) = S (length (rev l)).\nProof.\n  intros l. induction l as [| m l' IHl'].\n  - intros n. simpl. reflexivity.\n  - intros n. simpl.\nAbort."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 696–710    33 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Prove the singleton append lemma",
+      "section": "Reasoning About Lists",
+      "source_lines": "711-724",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Prove the singleton append lemma"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Appending one element increases length by one, regardless of the first list.\nInduct on that first list to expose the recursion of append."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem app_length_S: forall l n,\n  length (l ++ [n]) = S (length l).\nProof.\n  intros l n. induction l as [| m l' IHl'].\n  - simpl. reflexivity.\n  - simpl.\n    rewrite IHl'.\n    reflexivity.\nQed."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 711–724    34 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Finish the reverse length proof",
+      "section": "Reasoning About Lists",
+      "source_lines": "725-740",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Finish the reverse length proof"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Simplify rev in the cons case to expose the append.\nUse app_length_S first, then the induction hypothesis for the reversed tail."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem rev_length : forall l : natlist,\n  length (rev l) = length l.\nProof.\n  intros l. induction l as [| n l' IHl'].\n  - reflexivity.\n  - simpl.\n    rewrite -> app_length_S.\n    rewrite -> IHl'.\n    reflexivity."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 725–740    35 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Compare a general lemma and two proof styles",
+      "section": "Reasoning About Lists",
+      "source_lines": "741-828",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Compare a general lemma and two proof styles"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists:Induction on Lists"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem app_length : forall l1 l2 : natlist,\n  length (l1 ++ l2) = (length l1) + (length l2).\nProof.\n  intros l1 l2. induction l1 as [| n l1' IHl1'].\n  - reflexivity.\n  - simpl. rewrite -> IHl1'. reflexivity.  Qed."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 741–828    36 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Appending any two lists adds their lengths.\nState intermediate goals or focus on the helper and induction step."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Find lemmas by shape",
+      "section": "Reasoning About Lists",
+      "source_lines": "829-874",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Find lemmas by shape"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists:Search"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Search rev.\nSearch (_ + _ = _ + _).\nSearch (_ + _ = _ + _) inside Induction.\nSearch (?x + ?y = ?y + ?x)."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 829–874    37 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Search by an identifier, an equality pattern, or a specific module.\nA repeated pattern variable must match the same term."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercises on append and reverse",
+      "section": "Reasoning About Lists",
+      "source_lines": "875-914",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercises on append and reverse"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:List Exercises, Part 1"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Start with right identity and reverse over append.\nReversing twice is an involution, so rev (rev l) must return l."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem app_nil_r : forall l : natlist,\n  l ++ [] = l.\nProof. (* TODO *) Admitted.\nTheorem rev_app_distr: forall l1 l2 : natlist,\n  rev (l1 ++ l2) = rev l2 ++ rev l1.\nProof. (* TODO *) Admitted.\nTheorem rev_involutive : forall l : natlist,\n  rev (rev l) = l.\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 875–914    38 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Exercises on reassociation and filtering",
+      "section": "Reasoning About Lists",
+      "source_lines": "902-914",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Exercises on reassociation and filtering"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists:List Exercises, Part 1"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem app_assoc4 : forall l1 l2 l3 l4 : natlist,\n  l1 ++ (l2 ++ (l3 ++ l4)) = ((l1 ++ l2) ++ l3) ++ l4.\nProof. (* TODO *) Admitted.\nLemma nonzeros_app : forall l1 l2 : natlist,\n  nonzeros (l1 ++ l2) = (nonzeros l1) ++ (nonzeros l2).\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 902–914    39 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Reassociate four lists with prior results.\nShow that filtering after append matches appending the filtered results."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on boolean list equality",
+      "section": "Reasoning About Lists",
+      "source_lines": "915-942",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on boolean list equality"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:List Exercises, Part 1"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Compare list shapes and corresponding elements.\nProve that each list compares equal to itself."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint eqblist (l1 l2 : natlist) : bool\n  (* TODO *). Admitted.\nExample test_eqblist1 :\n  (eqblist nil nil = true).\n (* TODO *) Admitted.\nExample test_eqblist3 :\n  eqblist [1;2;3] [1;2;4] = false.\n (* TODO *) Admitted.\nTheorem eqblist_refl : forall l:natlist,\n  true = eqblist l l.\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 915–942    40 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercise on counts and a successor bound",
+      "section": "Reasoning About Lists",
+      "source_lines": "943-968",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercise on counts and a successor bound"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:List Exercises, Part 2"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Adding a value should make its count nonzero.\nThe chapter proves n <=? S n for use in later bag reasoning."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem count_member_nonzero : forall (s : bag),\n  1 <=? (count 1 (1 :: s)) = true.\nProof. (* TODO *) Admitted.\nTheorem leb_n_Sn : forall n,\n  n <=? (S n) = true.\nProof.\n  intros n. induction n as [| n' IHn'].\n  - simpl.  reflexivity.\n  - simpl.  rewrite IHn'.  reflexivity.  Qed."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 943–968    41 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Exercises on removing and combining bags",
+      "section": "Reasoning About Lists",
+      "source_lines": "969-990",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Exercises on removing and combining bags"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Reasoning About Lists:List Exercises, Part 2"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem remove_does_not_increase_count: forall (s : bag),\n  (count 0 (remove_one 0 s)) <=? (count 0 s) = true.\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 969–990    42 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Removing one occurrence cannot increase the count of 0.\nFor the optional exercise, state a property of count and sum and prove it."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercises on injectivity",
+      "section": "Reasoning About Lists",
+      "source_lines": "991-1019",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercises on injectivity"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Reasoning About Lists:List Exercises, Part 2"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Apply an involution twice to recover the input.\nAdapt the argument to lists without induction."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem involution_injective : forall (f : nat -> nat),\n    (forall n : nat, n = f (f n)) -> (forall n1 n2 : nat, f n1 =\n  f n2 -> n1 = n2).\nProof. (* TODO *) Admitted.\nTheorem rev_injective : forall (l1 l2 : natlist),\n  rev l1 = rev l2 -> l1 = l2.\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 991–1019    43 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "See why a numeric sentinel is ambiguous",
+      "section": "Options",
+      "source_lines": "1020-1040",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "See why a numeric sentinel is ambiguous"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Options"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "The number 42 can mean either a successful result or an invalid index.\nA separate constructor can represent failure unambiguously."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Fixpoint nth_bad (l:natlist) (n:nat) : nat :=\n  match l with\n  | nil => 42\n  | a :: l' => match n with\n               | 0 => a\n               | S n' => nth_bad l' n'\n               end\n  end."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 1020–1040    44 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Return success or failure explicitly",
+      "section": "Options",
+      "source_lines": "1041-1068",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Return success or failure explicitly"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Options"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Use Some for a result and None for an invalid index.\nZero selects the head, and a successor searches the tail."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Inductive natoption : Type :=\n  | Some (n : nat)\n  | None.\nFixpoint nth_error (l:natlist) (n:nat) : natoption :=\n  match l with\n  | nil => None\n  | a :: l' => match n with\n               | O => Some a\n               | S n' => nth_error l' n'\n               end\n  end."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 1041–1068    45 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Test lookups and choose a default",
+      "section": "Options",
+      "source_lines": "1069-1088",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Test lookups and choose a default"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Options"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Check the first, last, and out-of-range indices.\nUse option_elim when the caller wants to supply a default for None."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Example test_nth_error1 : nth_error [4;5;6;7] 0 = Some 4.\nProof. reflexivity. Qed.\nExample test_nth_error2 : nth_error [4;5;6;7] 3 = Some 7.\nProof. reflexivity. Qed.\nExample test_nth_error3 : nth_error [4;5;6;7] 9 = None.\nProof. reflexivity. Qed.\nDefinition option_elim (d : nat) (o : natoption) : nat :=\n  match o with\n  | Some n' => n'\n  | None => d\n  end."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 1069–1088    46 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercises on optional heads",
+      "section": "Options",
+      "source_lines": "1089-1119",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercises on optional heads"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Options"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "hd_error returns Some for a nonempty list and None for nil.\nCompare using option_elim on hd_error with calling hd directly."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Definition hd_error (l : natlist) : natoption\n  (* TODO *). Admitted.\nExample test_hd_error1 : hd_error [] = None.\n (* TODO *) Admitted.\nExample test_hd_error2 : hd_error [1] = Some 1.\n (* TODO *) Admitted.\nTheorem option_elim_hd : forall (l:natlist) (default:nat),\n  hd default l = option_elim default (hd_error l).\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 1089–1119    47 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Give map keys a dedicated type",
+      "section": "Partial Maps",
+      "source_lines": "1120-1145",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Give map keys a dedicated type"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Partial Maps"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Inductive id : Type :=\n  | Id (n : nat).\nDefinition eqb_id (x1 x2 : id) :=\n  match x1, x2 with\n  | Id n1, Id n2 => n1 =? n2\n  end."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 1120–1145    48 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Wrap a number in Id to distinguish keys from ordinary naturals.\nUnwrap both keys before comparing their numbers with =?."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Exercise on key equality",
+      "section": "Partial Maps",
+      "source_lines": "1146-1151",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Exercise on key equality"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Partial Maps"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Theorem eqb_id_refl : forall x, eqb_id x x = true.\nProof. (* TODO *) Admitted."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 1146–1151    49 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "Reflexivity of eqb_id reduces to a property of the number inside the key."
+        }
+      ]
+    },
+    {
+      "source_slide": 44,
+      "purpose": "Represent maps as records",
+      "section": "Partial Maps",
+      "source_lines": "1152-1170",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s44_sh2",
+          "text": "Represent maps as records"
+        },
+        {
+          "slot_id": "s44_sh3",
+          "text": "Partial Maps"
+        },
+        {
+          "slot_id": "s44_sh5",
+          "text": "Module PartialMap.\nExport NatList.\nInductive partial_map : Type :=\n  | empty\n  | record (i : id) (v : nat) (m : partial_map)."
+        },
+        {
+          "slot_id": "s44_sh7",
+          "text": ""
+        },
+        {
+          "slot_id": "s44_sh9",
+          "text": "Lists.v · 1152–1170    50 / 52"
+        },
+        {
+          "slot_id": "s44_sh12",
+          "text": "empty has no entries, and record stores a key and value in front of a map.\nExport NatList to use its definitions in the module."
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Update by shadowing and search from the front",
+      "section": "Partial Maps",
+      "source_lines": "1171-1189",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Update by shadowing and search from the front"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Partial Maps"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "An update adds a new record ahead of any old binding.\nfind returns the first matching record, or None if no key matches."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Definition update (d : partial_map)\n                  (x : id) (value : nat)\n                  : partial_map :=\n  record x value d.\nFixpoint find (x : id) (d : partial_map) : natoption :=\n  match d with\n  | empty => None\n  | record y v d' => if eqb_id x y\n                     then Some v\n                     else find x d'\n  end."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 1171–1189    51 / 52"
+        }
+      ]
+    },
+    {
+      "source_slide": 15,
+      "purpose": "Exercises on reading after update",
+      "section": "Partial Maps",
+      "source_lines": "1190-1207",
+      "layout_rationale": {
+        "layout_pattern": "Lead bullets above a dark code panel",
+        "why_fit": "Intuition comes before the worked example or exercise code.",
+        "risk": "Keep reference font sizes and check actual line fit."
+      },
+      "replacements": [
+        {
+          "slot_id": "s15_sh2",
+          "text": "Exercises on reading after update"
+        },
+        {
+          "slot_id": "s15_sh3",
+          "text": "Partial Maps"
+        },
+        {
+          "slot_id": "s15_sh5",
+          "text": "Looking up the updated key returns the new value.\nLooking up a distinct key gives the same result as before."
+        },
+        {
+          "slot_id": "s15_sh7",
+          "text": "Theorem update_eq :\n  forall (d : partial_map) (x : id) (v: nat),\n    find x (update d x v) = Some v.\nProof. (* TODO *) Admitted.\nTheorem update_neq :\n  forall (d : partial_map) (x y : id) (o: nat),\n    eqb_id x y = false -> find x (update d y o) = find x d.\nProof. (* TODO *) Admitted.\nEnd PartialMap."
+        },
+        {
+          "slot_id": "s15_sh9",
+          "text": ""
+        },
+        {
+          "slot_id": "s15_sh11",
+          "text": "Lists.v · 1190–1207    52 / 52"
+        }
+      ]
+    }
+  ]
+}

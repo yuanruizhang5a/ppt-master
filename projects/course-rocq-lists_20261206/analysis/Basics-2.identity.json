@@ -1,0 +1,153 @@
+{
+  "source": "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.pptx",
+  "slide_count": 82,
+  "canvas": {
+    "width_px": 1024,
+    "height_px": 768,
+    "aspect": 1.3333
+  },
+  "theme": {
+    "palette": {
+      "background": "#FFFFFF",
+      "background_alt": "#F5F5F8",
+      "text": "#171717",
+      "text_alt": "#1F497D",
+      "hyperlink": "#262686",
+      "accent1": "#3333B2",
+      "accent2": "#262686",
+      "accent3": "#006B2D",
+      "accent4": "#3333B2",
+      "accent5": "#B42318",
+      "accent6": "#D6D6E5",
+      "primary": "#3333B2"
+    },
+    "fonts": {
+      "title": {
+        "latin": "Arial",
+        "ea": "Microsoft YaHei",
+        "cs": "Arial",
+        "scripts": {
+          "Jpan": "Microsoft YaHei",
+          "Hang": "Microsoft YaHei",
+          "Hans": "Microsoft YaHei",
+          "Hant": "Microsoft YaHei"
+        }
+      },
+      "body": {
+        "latin": "Arial",
+        "ea": "Microsoft YaHei",
+        "cs": "Arial",
+        "scripts": {
+          "Jpan": "Microsoft YaHei",
+          "Hang": "Microsoft YaHei",
+          "Hans": "Microsoft YaHei",
+          "Hant": "Microsoft YaHei"
+        }
+      }
+    },
+    "sizes": {
+      "title": 25.5,
+      "body": 18.0,
+      "body_levels": [
+        18.0,
+        17.0,
+        16.0,
+        14.5,
+        13.5,
+        12.5,
+        11.0,
+        10.0,
+        9.0
+      ]
+    }
+  },
+  "observed": {
+    "fonts": {
+      "latin": [
+        {
+          "value": "Consolas",
+          "count": 617
+        },
+        {
+          "value": "Arial",
+          "count": 23
+        }
+      ],
+      "ea": [
+        {
+          "value": "Consolas",
+          "count": 617
+        }
+      ]
+    },
+    "sizes_pt": [
+      {
+        "value": 16.5,
+        "count": 701
+      },
+      {
+        "value": 18.0,
+        "count": 167
+      },
+      {
+        "value": 16.0,
+        "count": 116
+      },
+      {
+        "value": 10.5,
+        "count": 82
+      },
+      {
+        "value": 27.0,
+        "count": 76
+      },
+      {
+        "value": 17.0,
+        "count": 16
+      },
+      {
+        "value": 13.5,
+        "count": 13
+      },
+      {
+        "value": 15.0,
+        "count": 11
+      }
+    ],
+    "colors": [
+      {
+        "value": "#F5F5FA",
+        "count": 616
+      },
+      {
+        "value": "#272735",
+        "count": 86
+      },
+      {
+        "value": "#FFFFFF",
+        "count": 83
+      },
+      {
+        "value": "#262686",
+        "count": 80
+      },
+      {
+        "value": "#171717",
+        "count": 13
+      },
+      {
+        "value": "#FF0000",
+        "count": 13
+      },
+      {
+        "value": "#3333B2",
+        "count": 12
+      },
+      {
+        "value": "#0070C0",
+        "count": 8
+      }
+    ]
+  },
+  "layout_sizes_pt": []
+}

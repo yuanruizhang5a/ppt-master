@@ -1,0 +1,59 @@
+Pairs of Numbers
+3-20|Build a pair|Import the previous chapter and open the NatList module.|The pair constructor packages exactly two natural numbers.|3-4,13-14,20
+21-36|Project the two components|Pattern matching opens the pair and gives each component a name.|fst returns the first number, while snd returns the second.|25-35
+37-65|Use familiar pair notation|The notation (x,y) stands for pair x y.|Use the same notation in expressions and patterns.|43,48,50-64
+66-97|Distinguish pair patterns from simultaneous matches|A pair pattern opens one value.|A simultaneous match examines two separate values.|-
+98-117|See where computation stops|With an explicit pair, reflexivity computes both projections.|With an unknown p, neither projection can inspect its constructor.|102-106,110-116
+118-129|Expose the pair constructor|Use destruct to name the two components of p.|One constructor gives one subgoal.|120-124
+130-144|Exercises on swapping|Compare swapped components with swap_pair.|The optional exercise asks what fst returns after a swap.|131-135,138-142
+Lists of Numbers
+145-158|Build lists from nil and cons|nil is empty, and cons adds a head to an existing list.|The tail is itself a natlist, so any finite list can be built this way.|151-157
+159-208|Read list notation|Right associativity makes a :: b :: [] nest to the right.|Addition binds more tightly than ::, so 1 + 2 :: [3] starts with 3.|164-178
+209-222|Repeat a value|The number of copies determines the recursion.|Zero copies yields nil, while a successor adds one more copy.|216-221
+223-233|Count the list cells|length returns zero for nil.|A cons cell adds one to the length of its tail.|227-232
+234-257|Append two lists|Traverse only the first list.|At nil, return the second list and preserve its order.|238-248
+258-277|Read the head and tail|hd needs a default value for an empty list.|tl can return nil for an empty input.|266-276
+278-287|Check ordinary and empty inputs|Test a nonempty head and tail.|Also test the fallback value for hd on nil.|278-283
+288-329|Exercise on filtering and counting|Remove zeroes or keep only odd members without changing their order.|Count the odd members using the result of filtering.|294-297,301-304,314-315
+330-364|Exercise on interleaving|Take elements alternately from the two lists, then keep the leftovers.|Match both lists together if structural recursion is difficult to express.|344-360
+365-387|Represent bags and count occurrences|A bag is a multiset, so order is irrelevant and multiplicity matters.|Use natlist as the representation and count every matching entry.|371,378-386
+388-421|Exercise on bag operations|Reuse an existing function for bag sum.|Use add to insert and member to test for a value.|398-402,404-407,412-416
+422-450|Exercise on removing one occurrence|Remove at most one matching value.|Return the original bag when the value is absent.|432-436,443-448
+451-471|Exercise on removal and inclusion|remove_all discards every matching occurrence.|included must respect how many times each number appears.|451-456,463-469
+472-487|Exercise on the effect of adding|State how adding an element affects its count.|Leave the theorem statement and proof as student work.|-
+Reasoning About Lists
+488-503|Prove by evaluation|Append immediately inspects its first argument.|An empty first argument lets reflexivity close the goal.|494-496
+504-531|Prove by cases|Split an unknown list into nil and cons.|The cons branch introduces both a head and a tail.|506-513
+Reasoning About Lists:Induction on Lists
+532-564|Choose the induction hypothesis|Prove the property for nil, then for n :: l′ assuming it for l′.|Each tail is smaller, so the cases cover every finite list.|-
+565-583|Prove append associativity|Induct on the argument that append examines first.|In the cons case, simplify and rewrite using the hypothesis for the tail.|565-572
+584-616|Explain the same proof in words|For nil, unfold append on both sides.|For cons, the heads match and the hypothesis equates the tails.|-
+617-641|Diagnose a hypothesis that is too narrow|The original statement repeats the same count twice.|The step has unequal counts, outside the hypothesis.|626-640
+642-655|Generalize the two counts|Give the two counts independent names.|Induct on the first count and rewrite using the more general result.|644-654
+656-672|Reverse a list|Reverse the tail before appending the old head as a singleton.|Reversing nil yields nil.|662-667
+673-695|Find the missing fact about length|The goal is about appending a singleton to the reversed tail.|The induction hypothesis alone says nothing about length after append.|677-694
+696-710|See why a narrow helper still gets stuck|A lemma for reversed lists still gives too narrow a hypothesis.|Look for a statement that describes appending to any list.|699-709
+711-724|Prove the singleton append lemma|Appending one element increases length by one, regardless of the first list.|Induct on that first list to expose the recursion of append.|713-724
+725-740|Finish the reverse length proof|Simplify rev in the cons case to expose the append.|Use app_length_S first, then the induction hypothesis for the reversed tail.|727-737
+741-828|Compare a general lemma and two proof styles|Appending any two lists adds their lengths.|State intermediate goals or focus on the helper and induction step.|743-753
+Reasoning About Lists:Search
+829-874|Find lemmas by shape|Search by an identifier, an equality pattern, or a specific module.|A repeated pattern variable must match the same term.|844,850,856,861
+Reasoning About Lists:List Exercises, Part 1
+875-914|Exercises on append and reverse|Start with right identity and reverse over append.|Reversing twice is an involution, and filtering nonzeros should distribute over append.|881-885,886-891,893-900
+902-914|Exercises on reassociation and filtering|Reassociate four lists with prior results.|Show that filtering after append matches appending the filtered results.|902-913
+915-942|Exercise on boolean list equality|Compare list shapes and corresponding elements.|Prove that each list compares equal to itself.|921-925,928-933,936-940
+Reasoning About Lists:List Exercises, Part 2
+943-968|Exercise on counts and a successor bound|Adding a value should make its count nonzero.|Prove the bound n <=? S n for use in later bag reasoning.|949-954,958-966
+969-990|Exercises on removing and combining bags|Removing one occurrence cannot increase the count of 0.|For the optional exercise, state a property of count and sum and prove it.|970-974
+991-1019|Exercises on injectivity|Apply an involution twice to recover the input.|Adapt the argument to lists without induction.|999-1003,1013-1017
+Options
+1020-1040|See why a numeric sentinel is ambiguous|The number 42 can mean either a successful result or an invalid index.|A separate constructor can represent failure unambiguously.|1027-1035
+1041-1068|Return success or failure explicitly|Use Some for a result and None for an invalid index.|Zero selects the head, and a successor searches the tail.|1042-1044,1060-1067
+1069-1088|Test lookups and choose a default|Check the first, last, and out-of-range indices.|Use option_elim when the caller wants to supply a default for None.|1069-1074,1083-1087
+1089-1119|Exercises on optional heads|hd_error returns Some for a nonempty list and None for nil.|Compare using option_elim on hd_error with calling hd directly.|1094-1098,1100-1104,1112-1116
+Partial Maps
+1120-1145|Give map keys a dedicated type|Wrap a number in Id to distinguish keys from ordinary naturals.|Unwrap both keys before comparing their numbers with =?.|1131-1132,1141-1144
+1146-1151|Exercise on key equality|Reflexivity of eqb_id reduces to a property of the number inside the key.||1147-1150
+1152-1170|Represent maps as records|empty has no entries, and record stores a key and value in front of a map.|Export NatList to use its definitions in the module.|1154-1159
+1171-1189|Update by shadowing and search from the front|An update adds a new record ahead of any old binding.|find returns the first matching record, or None if no key matches.|1171-1174,1182-1188
+1190-1207|Exercises on reading after update|Looking up the updated key returns the new value.|Looking up a distinct key gives the same result as before.|1191-1196,1199-1205

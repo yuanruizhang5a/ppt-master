@@ -1,0 +1,16 @@
+{
+  "output": "/home/zyr/myCode/ppt-master/projects/course-rocq/Lists.pptx",
+  "slide_count": 52,
+  "sections": [
+    "Lists",
+    "Pairs of Numbers",
+    "Lists of Numbers",
+    "Reasoning About Lists",
+    "Options",
+    "Partial Maps"
+  ],
+  "notes": 52,
+  "exact_editable_text": "passed",
+  "package_relationships": "passed",
+  "render": "PowerPoint renderer unavailable"
+}

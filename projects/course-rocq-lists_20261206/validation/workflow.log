@@ -1,0 +1,110 @@
+
+=== 2026-12-06T07:13:47.435Z NOTE id=a7d2b199d6a8 ===
+Project initialized: profile=default; path=/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206
+
+=== 2026-12-06T07:13:53.491Z PYTHON run=3738af78cc6e ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/project_manager.py", "import-sources", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206", "/home/zyr/myCode/ppt-master/projects/course-rocq/Basics-2.pptx", "/home/zyr/myCode/ppt-master/projects/course-rocq/lf/Lists.html", "/home/zyr/myCode/ppt-master/projects/course-rocq/lf/Lists.v", "/home/zyr/myCode/ppt-master/projects/course-rocq/build.md", "--copy"]
+
+=== 2026-12-06T07:13:53.796Z PYTHON run=21746701dd6c ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/pptx_intake.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis"]
+stderr:
+  PPTX intake -> /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis
+    identity: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/Basics-2.identity.json
+    slide_library: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/Basics-2.slide_library.json
+    source_profile: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/source_profile.json
+=== 2026-12-06T07:13:54.004Z END run=21746701dd6c elapsed_ms=208 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-12-06T07:13:54.094Z PYTHON run=5d2780c728d0 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.md
+=== 2026-12-06T07:13:54.531Z END run=5d2780c728d0 elapsed_ms=436 output_lines=3 retained=1 omitted=2 ===
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.md
+
+=== 2026-12-06T07:13:54.623Z PYTHON run=b3dab81a054c ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/doc_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Lists.html", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Lists.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Lists.md (86 KB)
+=== 2026-12-06T07:13:54.994Z END run=b3dab81a054c elapsed_ms=371 output_lines=3 retained=1 omitted=2 ===
+=== 2026-12-06T07:13:55.028Z END run=3738af78cc6e elapsed_ms=1537 output_lines=20 retained=1 omitted=19 ===
+
+=== 2026-12-06T07:17:17.362Z PYTHON run=32deea810fb3 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "check-plan", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/Basics-2.slide_library.json", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/check_report.json"]
+stderr:
+  Check report -> /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/check_report.json
+=== 2026-12-06T07:17:17.485Z END run=32deea810fb3 elapsed_ms=123 output_lines=47 retained=1 omitted=46 ===
+
+=== 2026-12-06T07:18:19.563Z PYTHON run=3c055c242854 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "check-plan", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/Basics-2.slide_library.json", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/check_report.json"]
+stderr:
+  Check report -> /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/check_report.json
+=== 2026-12-06T07:18:19.695Z END run=3c055c242854 elapsed_ms=131 output_lines=40 retained=1 omitted=39 ===
+
+=== 2026-12-06T07:18:53.997Z PYTHON run=c3d0865b7d23 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "check-plan", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/Basics-2.slide_library.json", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/check_report.json"]
+stderr:
+  Check report -> /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/check_report.json
+=== 2026-12-06T07:18:54.123Z END run=c3d0865b7d23 elapsed_ms=126 output_lines=36 retained=1 omitted=35 ===
+
+=== 2026-12-06T07:21:04.812Z PYTHON run=fd396ca68662 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "apply", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/sources/Basics-2.pptx", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/analysis/fill_plan.json", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists.pptx"]
+stderr:
+  Template-filled PPTX -> /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists_20261206_152104.pptx
+=== 2026-12-06T07:21:05.134Z END run=fd396ca68662 elapsed_ms=321 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-06T07:22:19.938Z PYTHON run=61b8bc26c138 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "validate", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206"]
+
+=== 2026-12-06T07:22:20.141Z PYTHON run=76fcf3cc26d8 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists_20261206_152104.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md
+=== 2026-12-06T07:22:20.458Z END run=76fcf3cc26d8 elapsed_ms=317 output_lines=3 retained=1 omitted=2 ===
+=== 2026-12-06T07:22:20.493Z END run=61b8bc26c138 elapsed_ms=554 output_lines=16 retained=0 omitted=16 ===
+
+=== 2026-12-06T07:22:30.441Z PYTHON run=b0bf0252c780 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "validate", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206"]
+
+=== 2026-12-06T07:22:30.636Z PYTHON run=d32f0e4c4927 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists_20261206_152104.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md
+=== 2026-12-06T07:22:30.937Z END run=d32f0e4c4927 elapsed_ms=301 output_lines=3 retained=1 omitted=2 ===
+=== 2026-12-06T07:22:30.972Z END run=b0bf0252c780 elapsed_ms=531 output_lines=17 retained=0 omitted=17 ===
+
+=== 2026-12-06T07:22:36.721Z PYTHON run=efe4dab0ba6e ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "validate", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206"]
+
+=== 2026-12-06T07:22:36.918Z PYTHON run=252ae3446027 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists_20261206_152104.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md
+=== 2026-12-06T07:22:37.228Z END run=252ae3446027 elapsed_ms=310 output_lines=3 retained=1 omitted=2 ===
+=== 2026-12-06T07:22:37.264Z END run=efe4dab0ba6e elapsed_ms=543 output_lines=18 retained=0 omitted=18 ===
+
+=== 2026-12-06T07:22:47.131Z PYTHON run=56e0f82de650 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/template_fill_pptx.py", "validate", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206"]
+
+=== 2026-12-06T07:22:47.328Z PYTHON run=0ead2c862c61 ===
+cwd: /home/zyr/myCode/ppt-master
+argv: ["/home/zyr/myCode/ppt-master/.venv/bin/python", "/home/zyr/myCode/ppt-master/skills/ppt-master/scripts/source_to_md/ppt_to_md.py", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/exports/Lists_20261206_152104.pptx", "-o", "/home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md"]
+stdout:
+  [OK] Saved Markdown to: /home/zyr/myCode/ppt-master/projects/course-rocq-lists_20261206/validation/readback.md
+=== 2026-12-06T07:22:47.595Z END run=0ead2c862c61 elapsed_ms=267 output_lines=3 retained=1 omitted=2 ===
+=== 2026-12-06T07:22:47.630Z END run=56e0f82de650 elapsed_ms=499 output_lines=55 retained=0 omitted=55 ===
