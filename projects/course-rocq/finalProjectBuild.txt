@@ -1,0 +1,48 @@
+## Create an illustration illustrating the final project
+
+Create an illustration for students' final project of a course. 
+It is about what should be contained in a final project and how to assess it. 
+
+## Basic requirement about the project
+
+Write a survey/study (综述/调研) about how interactive theorem proving techniques can be used in your research field. 
+
+## Content Requirements
+
+- State clearly which research field you are working on. E.g., security network, software verification, program reasoning, etc. Can be either general (if your supervisor has not decided your specific research content), or can be very specific (e.g., studying algorithms for network protocols, studying reasoning about C programs, etc. )
+
+- Describe that the research field in your own words: What it is about; How you understand it; What are the current hot topics. 
+
+- Introduce about Rocq from your own perspective: What it is; Its basic theory and principles; 
+
+- Introduce how you think Rocq can be applied to your research field: Describe the general roadmap (e.g., what is the general idea? How many methods?); introduce in detail how each method works. To do this part, you need to read recent related work about how to apply Rocq in your research field. And summarize the ideas from them; distill the key ideas from each method, categorize them. 
+
+- Introduce at least typical example in detail in one recent work: Describe in detail the problem/scenario/etc. about this example (what this example is about/what shall a reader know about this example in order to understand your work. ) ; describe the solution of using Rocq (does not simply list out all the source code. You need to introduce the ideas (how Rocq solve this problem/scenario/etc. ), provided with critical parts of Rocq code. )
+
+    Note that this example must somehow align with your idea about Rocq can be applied to your research. 
+
+Other requirements:
+
+- Write it just like you write a paper (to be more specific a survey): following basic requirements on writing a paper. E.g. need to contain basic parts a paper require: abstract, introduction, conclusion, references, etc. ; Cite every sentence/part of sentences do not come from your ideas; etc. (name a few for me). 
+
+## My Assessment of your report
+
+Several rules: 
+
+- Whether the whole report is well-structured: containing necessary parts required above; how it follows the basic format of a survey; how well its content is organized. 
+
+- If your own understanding/thoughts is clear and understandable enough. 
+
+- How well your ideas (about how to apply Rocq) match your research field. 
+
+- How well is your investigations of related work. How your investigations match your stated research field. 
+
+- The quality you describe the example: How well is your description of the example clear and understandable; How well is your description of the process of application of Rocq on this example clear and understandable. 
+
+- Other qualities used for judging a paper. 
+
+
+## Notes
+
+- this part takes 30% to 50% of the final score. 
+- please treat it seriously. 
