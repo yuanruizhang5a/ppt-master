@@ -253,17 +253,35 @@ Proof.
 Theorem plus_n_Sm : forall n m : nat,
   S (n + m) = n + (S m).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - simpl. reflexivity.
+  - simpl. rewrite -> IHn. reflexivity.
+  Qed.    
 
 Theorem add_comm : forall n m : nat,
   n + m = m + n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - simpl. rewrite add_0_r. reflexivity.
+  - simpl. rewrite <- plus_n_Sm. rewrite -> IHn. reflexivity.
+  Qed. 
+
+    
 
 Theorem add_assoc : forall n m p : nat,
   n + (m + p) = (n + m) + p.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - reflexivity.
+  - simpl. rewrite -> IHn. reflexivity.
+  Qed.
+
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (double_plus)
@@ -280,7 +298,12 @@ Fixpoint double (n:nat) :=
 
 Lemma double_plus : forall n, double n = n + n .
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - simpl. reflexivity.
+  - simpl. rewrite -> IHn. rewrite plus_n_Sm. reflexivity.
+  Qed.   
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (eqb_refl)
@@ -291,7 +314,12 @@ Proof.
 Theorem eqb_refl : forall n : nat,
   (n =? n) = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - reflexivity.
+  - simpl. rewrite -> IHn. reflexivity.
+  Qed.   
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (even_S)
@@ -306,7 +334,12 @@ Proof.
 Theorem even_S : forall n : nat,
   even (S n) = negb (even n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  induction n.
+  - simpl. reflexivity.
+  - rewrite -> IHn. simpl. rewrite negb_involutive. reflexivity.
+  Qed.
+
 (** [] *)
 
 (* ################################################################# *)
@@ -526,16 +559,48 @@ Definition manual_grade_for_eqb_refl_informal : option (nat*string) := None.
 Theorem add_shuffle3 : forall n m p : nat,
   n + (m + p) = m + (n + p).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  rewrite add_assoc'.
+  rewrite add_assoc'.
+  replace (n + m) with (m + n).
+  - reflexivity.
+  - rewrite add_comm. reflexivity.     
+  Qed.
+   
+    
 
 (** Now prove commutativity of multiplication.  You will probably want
     to look for (or define and prove) a "helper" theorem to be used in
     the proof of this one. Hint: what is [n * (1 + k)]? *)
+Lemma helper_mul_comm : forall n k : nat, n * (1 + k) = n + n * k.
+Proof.
+  intros.
+  induction n.
+  - simpl. reflexivity.
+  - simpl. simpl in IHn. 
+    rewrite IHn.
+    rewrite add_assoc'. 
+    rewrite add_assoc'.
+    replace (k + n) with (n + k).
+    + reflexivity.
+    + rewrite add_comm. reflexivity.
+  Qed.      
+
 
 Theorem mul_comm : forall m n : nat,
   m * n = n * m.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction m.
+  - simpl. rewrite mul_0_r. reflexivity.
+  - simpl. replace (n + m * n) with (n * (1 + m)).
+    + simpl. reflexivity.
+    + rewrite helper_mul_comm. 
+      replace (m * n) with (n * m).
+      reflexivity.
+Qed.         
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, optional (more_exercises)
@@ -551,26 +616,50 @@ Proof.
 Theorem leb_refl : forall n:nat,
   (n <=? n) = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - reflexivity.
+  - simpl. rewrite IHn. reflexivity.
+  Qed.  
 
 Theorem zero_neqb_S : forall n:nat,
   0 =? (S n) = false.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  simpl. 
+  reflexivity.
+  Qed.
 
 Theorem andb_false_r : forall b : bool,
   andb b false = false.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  destruct b.
+  - reflexivity.
+  - reflexivity.
+  Qed. 
 
 Theorem S_neqb_0 : forall n:nat,
   (S n) =? 0 = false.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  simpl.
+  reflexivity.
+  Qed.
 
 Theorem mult_1_l : forall n:nat, 1 * n = n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  simpl.
+  induction n.
+  - reflexivity.
+  - simpl. rewrite IHn. reflexivity.
+  Qed. 
 
 Theorem all3_spec : forall b c : bool,
   orb
@@ -579,17 +668,60 @@ Theorem all3_spec : forall b c : bool,
          (negb c))
   = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  intros.
+  destruct b , c.
+  - reflexivity.
+  - reflexivity.
+  - reflexivity.
+  - reflexivity.
+  Qed.
+
+Theorem add_shuffle4 : forall n m p : nat,
+  n + (m + p) = n + (p + m).
+Proof.
+  (* FILL IN HERE *) 
+  intros.
+  replace (m + p) with (p + m).
+  - reflexivity.
+  - rewrite add_comm. reflexivity.
+  Qed.
 
 Theorem mult_plus_distr_r : forall n m p : nat,
   (n + m) * p = (n * p) + (m * p).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction p.
+  - rewrite mul_0_r. rewrite mul_0_r. rewrite mul_0_r. reflexivity.
+  - rewrite mul_comm. 
+    replace (n * S p) with (S p * n).
+    replace (m * S p) with (S p * m).
+    + simpl. rewrite mul_comm. 
+      replace (p * n) with (n * p).
+      replace (p * m) with (m * p).
+      * rewrite IHp. rewrite add_assoc. rewrite add_assoc. 
+        replace (n + n * p + m) with (n + m + n * p).
+        { reflexivity. }
+        { rewrite <- add_assoc. rewrite <- add_shuffle4. rewrite add_assoc. reflexivity. }
+      * rewrite mul_comm. reflexivity.
+      * rewrite mul_comm. reflexivity.
+    + rewrite mul_comm. reflexivity.
+    + rewrite mul_comm. reflexivity.
+Qed.
 
+    
 Theorem mult_assoc : forall n m p : nat,
   n * (m * p) = (n * m) * p.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - simpl. reflexivity.
+  - simpl. rewrite mult_plus_distr_r. 
+    replace (n * (m * p)) with (n * m * p).
+    reflexivity.
+  Qed.
 (** [] *)
 
 (* ################################################################# *)
