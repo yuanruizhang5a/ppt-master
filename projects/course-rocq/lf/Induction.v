@@ -169,6 +169,9 @@ Proof.
     reflexivity. (* so far so good... *)
   - (* n = S n' *)
     simpl.       (* ...but here we are stuck again *)
+    destruct n'.
+    + reflexivity.
+    + simpl.    
 Abort.
 
 (** We could use [destruct n'] to get a bit further, but,
