@@ -281,7 +281,7 @@ Proof.
   (* FILL IN HERE *) 
   intros.
   induction n.
-  - reflexivity.
+  - simpl. reflexivity.
   - simpl. rewrite -> IHn. reflexivity.
   Qed.
 
@@ -340,7 +340,7 @@ Proof.
   (* FILL IN HERE *) 
   induction n.
   - simpl. reflexivity.
-  - rewrite -> IHn. simpl. rewrite negb_involutive. reflexivity.
+  - rewrite -> IHn. simpl. rewrite -> negb_involutive. reflexivity.
   Qed.
 
 (** [] *)
@@ -690,10 +690,41 @@ Proof.
   - rewrite add_comm. reflexivity.
   Qed.
 
+Lemma helper_mult_plus_distr_r : forall n k : nat, n * (S k) = n + n * k.
+Proof.
+  intros.
+  induction n.
+  - simpl. reflexivity.
+  - simpl. simpl in IHn. 
+    rewrite IHn.
+    rewrite add_assoc'. 
+    rewrite add_assoc'.
+    replace (k + n) with (n + k).
+    + reflexivity.
+    + rewrite add_comm. reflexivity.
+  Qed.   
+
 Theorem mult_plus_distr_r : forall n m p : nat,
   (n + m) * p = (n * p) + (m * p).
 Proof.
   (* FILL IN HERE *) 
+  intros.
+  induction p.
+  - rewrite mul_0_r. rewrite mul_0_r. rewrite mul_0_r. reflexivity.
+  - rewrite -> helper_mult_plus_distr_r.
+    rewrite -> helper_mult_plus_distr_r.
+    rewrite -> helper_mult_plus_distr_r.
+    replace (n + n * p + (m + m * p)) with (n + m + (n * p + m * p)).
+    + rewrite IHp. reflexivity.
+    + replace (n + n * p + (m + m * p)) with (n + (n * p + (m + m * p))).
+      * replace  (n * p + (m + m * p)) with (m + (n * p + m * p)).
+        { rewrite <- add_assoc'. reflexivity. }
+        { rewrite <- add_shuffle3. reflexivity. }
+      * rewrite <- add_assoc'. reflexivity.
+  Qed.
+
+
+(*
   intros.
   induction p.
   - rewrite mul_0_r. rewrite mul_0_r. rewrite mul_0_r. reflexivity.
@@ -712,7 +743,7 @@ Proof.
     + rewrite mul_comm. reflexivity.
     + rewrite mul_comm. reflexivity.
 Qed.
-
+*)
     
 Theorem mult_assoc : forall n m p : nat,
   n * (m * p) = (n * m) * p.
@@ -732,6 +763,7 @@ Proof.
 
 (** Recall the [bin] type we defined in [Basics]: *)
 
+(* 
 Inductive bin : Type :=
   | Z
   | B0 (n : bin)
@@ -747,6 +779,8 @@ Fixpoint incr (m:bin) : bin
 
 Fixpoint bin_to_nat (m:bin) : nat
   (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+
+  *)
 
 (** In [Basics], we did some unit testing of [bin_to_nat], but we
     didn't prove its correctness. Now we'll do so. *)
@@ -774,7 +808,24 @@ Fixpoint bin_to_nat (m:bin) : nat
 Theorem bin_to_nat_pres_incr : forall b : bin,
   bin_to_nat (incr b) = 1 + bin_to_nat b.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction b.
+  - simpl. reflexivity.
+  - simpl. reflexivity.
+  - simpl. 
+    replace (bin_to_nat (incr b) + 0) with (bin_to_nat (incr b)).
+    + replace (bin_to_nat b + 0) with (bin_to_nat b).
+      * rewrite IHb. 
+        rewrite <- add_assoc'.
+        simpl. 
+        replace (bin_to_nat b + S (bin_to_nat b)) with (S (bin_to_nat b + bin_to_nat b)).
+        { reflexivity. }
+        { rewrite plus_n_Sm. reflexivity. }
+      * rewrite add_0_r. reflexivity.
+    + rewrite add_0_r. reflexivity.
+  Qed.
+
 
 (** [] *)
 
@@ -783,7 +834,11 @@ Proof.
 (** Write a function to convert natural numbers to binary numbers. *)
 
 Fixpoint nat_to_bin (n:nat) : bin
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *) :=
+  match n with
+  | O => Z
+  | S n' => incr (nat_to_bin n')
+  end.
 
 (** Prove that, if we start with any [nat], convert it to [bin], and
     convert it back, we get the same [nat] which we started with.
@@ -797,7 +852,15 @@ Fixpoint nat_to_bin (n:nat) : bin
 
 Theorem nat_bin_nat : forall n, bin_to_nat (nat_to_bin n) = n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  induction n.
+  - simpl. reflexivity.
+  - simpl. 
+    rewrite bin_to_nat_pres_incr.
+    rewrite IHn.
+    simpl. reflexivity.
+  Qed.     
 
 (** [] *)
 
